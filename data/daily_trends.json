@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-11-28 15:06:06 UTC",
-  "last_scouted": "Gemini Live Scout (2026-11-28 15:06)",
-  "total_trends": 19,
+  "last_updated": "2026-11-29 10:56:16 UTC",
+  "last_scouted": "Gemini Live Scout (2026-11-29 10:56)",
+  "total_trends": 25,
   "trends": [
+    {
+      "id": "solar-system-exploration-drawing-guide-2026-11-29",
+      "title": "Draw the Galaxy: Space Explorers Edition",
+      "subtitle": "Step-by-Step Guide to Sketching Planets, Rockets, and Astronauts for Young Astronomers",
+      "topic": "Educational drawing book focusing on space themes, planetary facts, and technical sketching for kids aged 7-12.",
+      "category": "kids",
+      "category_name": "Kids Activity & Education",
+      "target_audience": "Children aged 7-12 interested in STEM and art",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for STEM-based art",
+        "Rising interest in space-themed activity books"
+      ],
+      "flipkart_signals": [
+        "Growth in educational hobby books",
+        "High demand for interactive learning materials"
+      ],
+      "recommended_keywords": [
+        "space drawing book",
+        "learn to draw planets",
+        "kids stem art",
+        "astronaut drawing guide",
+        "galaxy activity book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-11-29"
+    },
+    {
+      "id": "the-digital-nomad-tax-handbook-2026-11-29",
+      "title": "The Digital Nomad Tax Handbook",
+      "subtitle": "Navigating Global Residency, Remote Work Taxes, and Financial Compliance in 2027",
+      "topic": "Practical financial guide for remote workers, freelancers, and digital nomads managing multi-jurisdictional tax obligations.",
+      "category": "wealth",
+      "category_name": "Personal Finance & Business",
+      "target_audience": "Remote workers, freelancers, and digital nomads",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in remote work literature",
+        "Lack of comprehensive guides for global tax compliance"
+      ],
+      "flipkart_signals": [
+        "Growing interest in global freelance economy",
+        "Search spikes for international tax planning"
+      ],
+      "recommended_keywords": [
+        "digital nomad taxes",
+        "remote work finance",
+        "freelancer tax guide",
+        "global residency planning",
+        "financial compliance"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-11-29"
+    },
+    {
+      "id": "deep-work-for-students-2026-11-29",
+      "title": "Focus Flow: The Student's Guide to Deep Work",
+      "subtitle": "Mastering Concentration and Eliminating Digital Distractions for Academic Success",
+      "topic": "A productivity manual tailored for students to build deep work habits in an era of constant social media notifications.",
+      "category": "mindset",
+      "category_name": "Self-Improvement & Productivity",
+      "target_audience": "High school and college students",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for study hacks",
+        "Increased interest in digital minimalism"
+      ],
+      "flipkart_signals": [
+        "Strong student market for competitive exam prep",
+        "Focus-related self-help books trending"
+      ],
+      "recommended_keywords": [
+        "deep work for students",
+        "study productivity",
+        "academic focus",
+        "digital detox for students",
+        "concentration habits"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-11-29"
+    },
+    {
+      "id": "ai-prompt-engineering-for-creatives-2026-11-29",
+      "title": "The Creative AI Prompt Architect",
+      "subtitle": "Advanced Workflows for Designers, Writers, and Artists Using Generative Tools",
+      "topic": "Technical guide on advanced prompt engineering techniques specifically for creative professionals to enhance output quality.",
+      "category": "tech",
+      "category_name": "Technology & AI",
+      "target_audience": "Graphic designers, copywriters, and content creators",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Explosive growth in AI tool usage",
+        "Gap in professional-level prompt engineering books"
+      ],
+      "flipkart_signals": [
+        "Rising demand for AI skill-building courses",
+        "Tech-career growth interest"
+      ],
+      "recommended_keywords": [
+        "ai prompt engineering",
+        "generative ai for creatives",
+        "ai design workflows",
+        "advanced prompting",
+        "ai content creation"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-11-29"
+    },
+    {
+      "id": "circadian-rhythm-wellness-2026-11-29",
+      "title": "The Circadian Reset",
+      "subtitle": "Optimizing Sleep, Energy, and Metabolic Health Through Natural Light and Timing",
+      "topic": "Health and wellness guide focused on aligning daily routines with circadian rhythms to improve sleep quality and metabolic health.",
+      "category": "health",
+      "category_name": "Health & Wellness",
+      "target_audience": "Health-conscious adults and shift workers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for sleep optimization",
+        "Growing interest in biohacking"
+      ],
+      "flipkart_signals": [
+        "Rising awareness of lifestyle diseases",
+        "Interest in holistic health books"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm guide",
+        "sleep optimization",
+        "metabolic health",
+        "natural energy boost",
+        "wellness routine"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-11-29"
+    },
+    {
+      "id": "mindful-mandala-drawing-for-anxiety-2026-11-29",
+      "title": "Zen Lines: Mindful Mandala Drawing",
+      "subtitle": "A Meditative Guide to Creating Intricate Geometric Patterns for Stress Relief",
+      "topic": "A therapeutic drawing activity book that teaches the geometry and meditative practice of drawing mandalas from scratch.",
+      "category": "kids",
+      "category_name": "Arts & Crafts / Wellness",
+      "target_audience": "Teens and adults seeking stress relief through art",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for adult coloring/drawing alternatives",
+        "Stress-relief art is a top niche"
+      ],
+      "flipkart_signals": [
+        "Popularity of creative hobby books",
+        "Growth in mindfulness-based products"
+      ],
+      "recommended_keywords": [
+        "mandala drawing guide",
+        "meditative art",
+        "stress relief drawing",
+        "geometric pattern art",
+        "mindful sketching"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-11-29"
+    },
     {
       "id": "ai-driven-career-pivot-2026-11-28",
       "title": "The AI-Proof Career",
