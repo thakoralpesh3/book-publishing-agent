@@ -824,6 +824,39 @@
         "flipkart_excel",
         "amazon_md"
       ]
+    },
+    {
+      "id": "pending_flipkart_draw___discover_space__step-by-step_planetary_sket_1795951099",
+      "queue_id": "pending_flipkart_draw___discover_space__step-by-step_planetary_sket_1795951099",
+      "slug": "draw___discover_space__step-by-step_planetary_sket",
+      "platform": "flipkart",
+      "title": "draw___discover_space__step-by-step_planetary_sket",
+      "status": "pending",
+      "error_reason": "Flipkart upload interrupted: browser_launch_failed: BrowserType.launch_persistent_context: Timeout 180000ms exceeded.\nCall log:\n  - <launching> /home/alpesh/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --no-sandbox --disable-gpu --disable-software-rasterizer --disable-dev-shm-usage --user-data-dir=/home/alpesh/.cache/pub_agent_flipkart_profile --remote-debugging-pipe about:blank\n  - <launched> pid=16723\n  - [pid=16723][err] [16723:16723:1129/164704.366764:ERROR:content/browser/network_service_instance_impl.cc:618] Network service crashed or was terminated, restarting service.\n  - [pid=16723][err] [16723:16723:1129/164705.770771:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (75.4588s) location=Button@ui/views/controls/button/button.cc:669\n  - [pid=16723][err] [16723:16723:1129/164705.770864:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (75.4589s) location=Button@ui/views/controls/button/button.cc:669\n  - [pid=16723][err] [16723:16723:1129/164705.770980:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (75.459s) location=Button@ui/views/controls/button/button.cc:669\n  - [pid=16723][err] [16723:16723:1129/164705.771050:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (68.4686s) location=TabIcon@chrome/browser/ui/views/tabs/tab/tab_icon.cc:126\n | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
+      "failure_reason": "Flipkart upload interrupted: browser_launch_failed: BrowserType.launch_persistent_context: Timeout 180000ms exceeded.\nCall log:\n  - <launching> /home/alpesh/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --no-sandbox --disable-gpu --disable-software-rasterizer --disable-dev-shm-usage --user-data-dir=/home/alpesh/.cache/pub_agent_flipkart_profile --remote-debugging-pipe about:blank\n  - <launched> pid=16723\n  - [pid=16723][err] [16723:16723:1129/164704.366764:ERROR:content/browser/network_service_instance_impl.cc:618] Network service crashed or was terminated, restarting service.\n  - [pid=16723][err] [16723:16723:1129/164705.770771:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (75.4588s) location=Button@ui/views/controls/button/button.cc:669\n  - [pid=16723][err] [16723:16723:1129/164705.770864:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (75.4589s) location=Button@ui/views/controls/button/button.cc:669\n  - [pid=16723][err] [16723:16723:1129/164705.770980:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (75.459s) location=Button@ui/views/controls/button/button.cc:669\n  - [pid=16723][err] [16723:16723:1129/164705.771050:ERROR:ui/compositor/compositor_animation_observer.cc:65] CompositorAnimationObserver is active for too long (68.4686s) location=TabIcon@chrome/browser/ui/views/tabs/tab/tab_icon.cc:126\n | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
+      "auth_required": true,
+      "failure_stage": "upload",
+      "created_at": "2026-11-29 16:48:19",
+      "last_attempt": "2026-11-29 16:48:19",
+      "last_attempt_at": "2026-11-29 16:48:19",
+      "retry_count": 1,
+      "attempts": 1,
+      "max_retries": 5,
+      "next_retry_at": 1795972699.3646379,
+      "artifacts": {
+        "interior_pdf": true,
+        "cover_pdf": true,
+        "cover_front_jpg": true,
+        "flipkart_excel": true,
+        "amazon_md": true
+      },
+      "saved_files": [
+        "interior_pdf",
+        "cover_pdf",
+        "cover_front_jpg",
+        "flipkart_excel",
+        "amazon_md"
+      ]
     }
   ]
 }
