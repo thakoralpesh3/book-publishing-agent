@@ -121,7 +121,7 @@ def run_generate_cli(
             print("\nLaunching Amazon KDP Upload Assistant...")
             try:
                 kdp = KDPAssistant()
-                res = kdp.launch_assisted_session(book_dir, headless=False)
+                res = kdp.launch_assisted_session(book_dir, headless=True)
                 if res.get("status") in ["failed", "error"]:
                     from uploader.pending_queue import pending_queue
                     pending_queue.add_or_update(
@@ -145,7 +145,7 @@ def run_generate_cli(
             print("\nLaunching Flipkart Seller Hub Assistant...")
             try:
                 fk = FlipkartAssistant()
-                res = fk.launch_assisted_session(book_dir, headless=False)
+                res = fk.launch_assisted_session(book_dir, headless=True)
                 if res.get("status") in ["failed", "error"]:
                     from uploader.pending_queue import pending_queue
                     pending_queue.add_or_update(
@@ -475,13 +475,13 @@ def main():
     elif args.command == "upload-kdp":
         book_dir = config.OUTPUT_DIR / args.slug
         assistant = KDPAssistant()
-        res = assistant.launch_assisted_session(book_dir, headless=False)
+        res = assistant.launch_assisted_session(book_dir, headless=True)
         print("\nKDP Assistant Result:", res["status"])
 
     elif args.command == "upload-flipkart":
         book_dir = config.OUTPUT_DIR / args.slug
         assistant = FlipkartAssistant()
-        res = assistant.launch_assisted_session(book_dir, headless=False)
+        res = assistant.launch_assisted_session(book_dir, headless=True)
         print("\nFlipkart Assistant Result:", res["status"])
 
     elif args.command == "pending-uploads":

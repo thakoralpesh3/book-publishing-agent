@@ -398,7 +398,7 @@ async def create_book_endpoint(req: BookGenerationRequest):
                     jid = start_upload_job(
                         slug=book_data["slug"],
                         platform=plat,
-                        headless=False,
+                        headless=True,
                         auto_advance=True
                     )
                     auto_upload_job_ids.append(jid)
@@ -452,7 +452,7 @@ async def download_file(slug: str, filename: str):
 class UploadStartRequest(BaseModel):
     slug: str
     platform: str  # "kdp" or "flipkart"
-    headless: Optional[bool] = False
+    headless: Optional[bool] = True
     auto_advance: Optional[bool] = True
 
 @app.post("/api/upload/start")
@@ -463,7 +463,7 @@ async def start_upload_endpoint(req: UploadStartRequest):
         job_id = start_upload_job(
             slug=req.slug,
             platform=req.platform,
-            headless=req.headless or False,
+            headless=True if req.headless is None else req.headless,
             auto_advance=req.auto_advance if req.auto_advance is not None else True
         )
         return {"status": "started", "job_id": job_id, "platform": req.platform, "slug": req.slug}
@@ -501,7 +501,7 @@ async def trigger_kdp_upload(slug: str):
     if not book_dir.exists():
         raise HTTPException(status_code=404, detail="Book directory not found")
     try:
-        job_id = start_upload_job(slug=slug, platform="kdp", headless=False, auto_advance=True)
+        job_id = start_upload_job(slug=slug, platform="kdp", headless=True, auto_advance=True)
         return {"status": "started", "job_id": job_id, "platform": "kdp", "slug": slug}
     except Exception as e:
         logger.exception("KDP assistant error")
@@ -515,7 +515,7 @@ async def trigger_flipkart_upload(slug: str):
     if not book_dir.exists():
         raise HTTPException(status_code=404, detail="Book directory not found")
     try:
-        job_id = start_upload_job(slug=slug, platform="flipkart", headless=False)
+        job_id = start_upload_job(slug=slug, platform="flipkart", headless=True)
         return {"status": "started", "job_id": job_id, "platform": "flipkart", "slug": slug}
     except Exception as e:
         logger.exception("Flipkart assistant error")
@@ -558,7 +558,7 @@ async def retry_pending_uploads_endpoint(req: Optional[RetryPendingRequest] = No
         job_id = start_upload_job(
             slug=item["slug"],
             platform=plat,
-            headless=False if os.environ.get("DISPLAY") else True,
+            headless=True,
             auto_advance=True
         )
         return {"status": "started", "job_id": job_id, "queue_id": target_id, "slug": item["slug"]}
