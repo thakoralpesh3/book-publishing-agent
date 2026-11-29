@@ -397,7 +397,7 @@ class PendingUploadQueue:
                 job_id = start_upload_job(
                     slug=slug,
                     platform=platform,
-                    headless=True if not os.environ.get("DISPLAY") else False,
+                    headless=True,
                     auto_advance=True
                 )
                 dispatched.append({

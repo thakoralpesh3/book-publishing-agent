@@ -24,7 +24,7 @@ class KDPAssistant:
         self,
         book_dir: Path,
         book_type: str = "paperback", # "paperback" or "ebook"
-        headless: bool = False,
+        headless: bool = True,
         progress_cb: Optional[Callable[[str, int], None]] = None,
         auto_advance: bool = True,
         auto_publish: bool = True,

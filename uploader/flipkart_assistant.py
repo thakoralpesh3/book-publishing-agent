@@ -177,7 +177,7 @@ class FlipkartAssistant:
     def launch_assisted_session(
         self,
         book_dir: Path,
-        headless: bool = False,
+        headless: bool = True,
         progress_cb: Optional[Callable[[str, int], None]] = None,
         keep_open_seconds: int = 120
     ) -> Dict[str, Any]:

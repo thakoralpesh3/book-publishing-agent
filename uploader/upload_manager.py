@@ -26,7 +26,7 @@ _PLATFORM_LOCKS = {
 def start_upload_job(
     slug: str,
     platform: str, # "kdp" or "flipkart"
-    headless: bool = False,
+    headless: bool = True,
     auto_advance: bool = True,
     auto_publish: bool = True,
     keep_open_seconds: int = 120
