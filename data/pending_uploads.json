@@ -534,17 +534,17 @@
       "slug": "how_to_draw_cute_animals___fun_doodles_for_kids",
       "platform": "kdp",
       "title": "how_to_draw_cute_animals___fun_doodles_for_kids",
-      "status": "in_progress",
-      "error_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
-      "failure_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
+      "status": "pending",
+      "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
       "failure_stage": "upload",
       "created_at": "2026-11-22 12:38:29",
-      "last_attempt": "2026-11-29 22:42:21",
-      "last_attempt_at": "2026-11-29 22:42:21",
-      "retry_count": 27,
-      "attempts": 27,
+      "last_attempt": "2026-11-29 22:45:33",
+      "last_attempt_at": "2026-11-29 22:45:33",
+      "retry_count": 28,
+      "attempts": 28,
       "max_retries": 5,
-      "next_retry_at": 1795961906.6977098,
+      "next_retry_at": 1795994133.407003,
       "artifacts": {
         "interior_pdf": true,
         "cover_pdf": true,
@@ -559,7 +559,7 @@
         "flipkart_excel",
         "amazon_md"
       ],
-      "auth_required": false
+      "auth_required": true
     },
     {
       "id": "pending_kdp_how_to_draw_cute_animals__step-by-step_easy_drawin_1795331342",
