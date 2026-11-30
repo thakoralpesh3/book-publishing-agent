@@ -402,7 +402,7 @@
       "slug": "kids_drawing_book__how_to_draw_cute_animals__easy_",
       "platform": "kdp",
       "title": "kids_drawing_book__how_to_draw_cute_animals__easy_",
-      "status": "in_progress",
+      "status": "pending",
       "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
       "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
       "failure_stage": "upload",
@@ -412,7 +412,7 @@
       "retry_count": 30,
       "attempts": 30,
       "max_retries": 5,
-      "next_retry_at": 1796004251.7634614,
+      "next_retry_at": 1796060467.987065,
       "artifacts": {
         "interior_pdf": true,
         "cover_pdf": true,
