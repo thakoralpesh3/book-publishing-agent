@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-11-29 10:56:16 UTC",
-  "last_scouted": "Gemini Live Scout (2026-11-29 10:56)",
-  "total_trends": 25,
+  "last_updated": "2026-12-01 14:25:26 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-01 14:25)",
+  "total_trends": 31,
   "trends": [
+    {
+      "id": "urban-rooftop-gardening-india-2026-12-01",
+      "title": "The Concrete Jungle Harvest",
+      "subtitle": "A Step-by-Step Guide to Growing Organic Vegetables in Small Indian Apartments",
+      "topic": "Practical guide on container gardening, soil preparation for tropical climates, and seasonal vegetable selection for balconies.",
+      "category": "health",
+      "category_name": "Home & Garden",
+      "target_audience": "Urban professionals in Indian metros",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search volume for sustainable living",
+        "High interest in organic food sourcing"
+      ],
+      "flipkart_signals": [
+        "Increased sales in gardening tools",
+        "High demand for DIY home improvement books"
+      ],
+      "recommended_keywords": [
+        "urban gardening india",
+        "balcony kitchen garden",
+        "organic farming at home",
+        "container gardening",
+        "sustainable living"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-01"
+    },
+    {
+      "id": "neuro-divergent-focus-hacks-2026-12-01",
+      "title": "The ADHD Executive Function Toolkit",
+      "subtitle": "Customized Strategies for Productivity and Focus in a Distracted World",
+      "topic": "Actionable workflows and habit design specifically tailored for neurodivergent brains to manage deadlines and overwhelm.",
+      "category": "mindset",
+      "category_name": "Self-Help & Productivity",
+      "target_audience": "Neurodivergent professionals and students",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High engagement in productivity niches",
+        "Growing search for neurodiversity resources"
+      ],
+      "flipkart_signals": [
+        "Strong demand for self-improvement journals",
+        "Rising interest in mental health literature"
+      ],
+      "recommended_keywords": [
+        "adhd productivity",
+        "executive function hacks",
+        "focus strategies",
+        "neurodivergent success",
+        "time management"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-01"
+    },
+    {
+      "id": "kids-mythical-creatures-tracing-2026-12-01",
+      "title": "Legendary Beasts Tracing Book",
+      "subtitle": "Learn to Draw Dragons, Griffins, and Phoenixes with Easy Grid Methods",
+      "topic": "A structured drawing activity book focusing on tracing and grid-based sketching of mythical creatures for children aged 6-12.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Children aged 6-12 interested in fantasy",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High seasonal demand for fantasy-themed activity books",
+        "Strong reviews for grid-drawing method"
+      ],
+      "flipkart_signals": [
+        "Top-selling category for children's educational toys/books",
+        "High gift-purchase volume"
+      ],
+      "recommended_keywords": [
+        "how to draw dragons",
+        "mythical creatures drawing",
+        "kids activity book",
+        "drawing for beginners",
+        "fantasy art for kids"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-01"
+    },
+    {
+      "id": "bharat-digital-nomad-guide-2026-12-01",
+      "title": "The Bharat Digital Nomad",
+      "subtitle": "How to Build a Remote Career and Travel Across India on a Budget",
+      "topic": "Logistics of remote work in India, finding reliable internet, co-living spaces, and managing finances while traveling.",
+      "category": "wealth",
+      "category_name": "Career & Finance",
+      "target_audience": "Gen Z and Millennials in India",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Trending search for remote work lifestyle",
+        "High interest in travel-finance intersection"
+      ],
+      "flipkart_signals": [
+        "Growth in travel-related non-fiction",
+        "High demand for career-pivot guides"
+      ],
+      "recommended_keywords": [
+        "digital nomad india",
+        "remote work guide",
+        "work from anywhere",
+        "financial freedom",
+        "travel career"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-01"
+    },
+    {
+      "id": "ai-assisted-coding-for-non-tech-2026-12-01",
+      "title": "No-Code AI Automation",
+      "subtitle": "Build Your Own Apps and Workflows Using Generative AI Tools",
+      "topic": "A non-technical guide to using AI tools to build simple web apps, automate emails, and manage data without writing code.",
+      "category": "tech",
+      "category_name": "Technology & Computing",
+      "target_audience": "Small business owners and non-technical entrepreneurs",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Dominant search volume for AI productivity",
+        "High pre-order interest in no-code books"
+      ],
+      "flipkart_signals": [
+        "Rising demand for tech-skill books",
+        "High interest in startup/entrepreneurship content"
+      ],
+      "recommended_keywords": [
+        "no code ai",
+        "ai for business",
+        "automation guide",
+        "build apps without coding",
+        "generative ai workflows"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-01"
+    },
+    {
+      "id": "ayurvedic-sleep-rituals-2026-12-01",
+      "title": "The Ayurvedic Sleep Reset",
+      "subtitle": "Ancient Wisdom for Modern Insomnia and Restorative Rest",
+      "topic": "Integrating Ayurvedic principles, circadian rhythm alignment, and herbal tea recipes for better sleep quality.",
+      "category": "health",
+      "category_name": "Wellness & Health",
+      "target_audience": "Stressed urban professionals",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for holistic wellness",
+        "Strong interest in sleep-aid alternatives"
+      ],
+      "flipkart_signals": [
+        "Popularity of Ayurveda-based wellness products",
+        "High demand for health-lifestyle books"
+      ],
+      "recommended_keywords": [
+        "ayurvedic sleep",
+        "insomnia cure",
+        "natural sleep remedies",
+        "wellness rituals",
+        "circadian rhythm"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-01"
+    },
     {
       "id": "solar-system-exploration-drawing-guide-2026-11-29",
       "title": "Draw the Galaxy: Space Explorers Edition",
