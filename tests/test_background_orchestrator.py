@@ -107,7 +107,7 @@ class TestBackgroundOrchestrator(unittest.TestCase):
         """Verifies live scouting with exclude_topics is triggered when local/default trends are exhausted."""
         temp_out = self.temp_dir / "out_empty"
         temp_out.mkdir(parents=True, exist_ok=True)
-        today_utc = __import__("datetime").datetime.utcnow().strftime("%Y-%m-%d")
+        today_utc = __import__("datetime").datetime.now(__import__("datetime").timezone.utc).strftime("%Y-%m-%d")
         fresh_trend = {
             "id": f"space-doodles-{today_utc}",
             "title": "Outer Space Doodles for Creative Kids",
