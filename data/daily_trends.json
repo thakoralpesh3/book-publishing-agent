@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-01 14:25:26 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-01 14:25)",
-  "total_trends": 31,
+  "last_updated": "2026-12-02 14:30:25 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-02 14:30)",
+  "total_trends": 37,
   "trends": [
+    {
+      "id": "how-to-draw-mythical-dragons-and-legendary-creatures-2026-12",
+      "title": "How to Draw Mythical Dragons & Legendary Creatures",
+      "subtitle": "Step-by-Step Easy Drawing Book for Kids and Teens",
+      "topic": "A comprehensive, step-by-step drawing activity book teaching kids and young teens how to sketch fantasy creatures, mythical dragons, griffins, and phoenixes with grid-based tracking and coloring pages.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Kids and teens aged 8-14 interested in fantasy art and sketching",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 6,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume in Children's Fantasy Art & Instruction",
+        "Surging demand for printable activity workbooks"
+      ],
+      "flipkart_signals": [
+        "Top-performing category for illustrated holiday gift books",
+        "High sell-through rate for step-by-step drawing guides"
+      ],
+      "recommended_keywords": [
+        "how to draw dragons for kids",
+        "mythical creature drawing book",
+        "fantasy art activity book",
+        "step by step sketch book",
+        "kids drawing guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-02"
+    },
+    {
+      "id": "the-gig-economy-wealth-formula-2026-12-02",
+      "title": "The Gig Economy Wealth Formula",
+      "subtitle": "Smart Strategies to Scale Freelance Income and Build Long-Term Assets",
+      "topic": "An actionable guide for modern freelancers, creators, and independent professionals on diversifying revenue streams, optimizing tax strategies, and transitioning from trading time for money to building scalable digital assets.",
+      "category": "wealth",
+      "category_name": "Personal Finance & Business",
+      "target_audience": "Freelancers, gig workers, and side-hustlers aged 22-45",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Movers & Shakers",
+      "amazon_signals": [
+        "Rapid rank climb in Business Personal Finance",
+        "High wishlist additions for side-hustle guides"
+      ],
+      "flipkart_signals": [
+        "Surging interest in entrepreneurial self-help books across Indian metros",
+        "Strong corporate gifting and self-development sector demand"
+      ],
+      "recommended_keywords": [
+        "gig economy wealth",
+        "freelance income strategies",
+        "side hustle wealth building",
+        "digital asset creation",
+        "personal finance for freelancers"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-02"
+    },
+    {
+      "id": "deep-focus-blueprint-2026-12-02",
+      "title": "The Deep Focus Blueprint",
+      "subtitle": "Neuroscience-Backed Systems to Eliminate Digital Distractions and Reclaim Attention",
+      "topic": "A practical roadmap utilizing cognitive science and behavioral psychology to break dopamine loops, optimize daily energy cycles, and achieve sustained flow states in a hyper-connected world.",
+      "category": "mindset",
+      "category_name": "Productivity & Personal Growth",
+      "target_audience": "Knowledge workers, students, and professionals struggling with digital overload",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 7,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Top bestseller rankings in Time Management & Psychology",
+        "High reader engagement and review velocity"
+      ],
+      "flipkart_signals": [
+        "Massive demand for competitive exam study companions and productivity manuals",
+        "Consistently high search queries for focus and habit books"
+      ],
+      "recommended_keywords": [
+        "deep focus productivity",
+        "eliminate distractions guide",
+        "attention economy survival",
+        "neuroscience of focus",
+        "habit design for deep work"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-02"
+    },
+    {
+      "id": "prompt-engineering-for-software-architects-2026-12-02",
+      "title": "Prompt Engineering for Software Architects",
+      "subtitle": "Advanced LLM Integration Patterns, Code Generation, and Automated Testing Workflows",
+      "topic": "A technical masterclass for developers and system architects on leveraging large language models for production-grade software development, automated code review, and secure API orchestration.",
+      "category": "tech",
+      "category_name": "Technology & Computing",
+      "target_audience": "Software engineers, tech leads, and computer science professionals",
+      "book_type": "standard",
+      "suggested_trim_size": "7x10",
+      "suggested_chapters": 10,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Movers & Shakers",
+      "amazon_signals": [
+        "Explosive category growth in Artificial Intelligence Programming",
+        "High pre-order conversion rates"
+      ],
+      "flipkart_signals": [
+        "High demand from Indian tech hubs (Bangalore, Hyderabad, Pune) for specialized IT literature",
+        "Strong institutional and professional buyer base"
+      ],
+      "recommended_keywords": [
+        "prompt engineering for developers",
+        "LLM integration architecture",
+        "AI code generation workflows",
+        "software development automation",
+        "advanced generative AI guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-02"
+    },
+    {
+      "id": "circadian-sleep-reset-2026-12-02",
+      "title": "The Circadian Sleep Reset",
+      "subtitle": "Natural Protocols to Fix Your Body Clock, Deepen Rest, and Wake Up Energized",
+      "topic": "An evidence-based wellness guide exploring circadian rhythms, light exposure optimization, evening nutrition, and environmental adjustments to cure chronic fatigue and enhance physical recovery.",
+      "category": "health",
+      "category_name": "Health & Wellness",
+      "target_audience": "Health-conscious adults, shift workers, and sleep-deprived professionals",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Consistent top performance in Sleep Disorders & Wellness",
+        "High conversion rates from health and biohacking newsletters"
+      ],
+      "flipkart_signals": [
+        "Growing wellness book category trend in urban India",
+        "High traction for holistic health and longevity titles"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm reset",
+        "natural sleep improvement",
+        "fix chronic fatigue",
+        "deep sleep protocols",
+        "biohacking sleep quality"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-02"
+    },
+    {
+      "id": "persuasion-and-executive-presence-2026-12-02",
+      "title": "Persuasion & Executive Presence",
+      "subtitle": "Mastering High-Stakes Communication, Negotiation, and Leadership Charisma",
+      "topic": "A practical guide for rising leaders, managers, and entrepreneurs on mastering boardroom communication, active listening, non-verbal authority, and persuasive storytelling.",
+      "category": "mindset",
+      "category_name": "Career & Leadership",
+      "target_audience": "Mid-to-senior level professionals, corporate managers, and startup founders",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 9,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Movers & Shakers",
+      "amazon_signals": [
+        "Strong steady seller in Business Communication & Leadership",
+        "High corporate bulk-buying signals"
+      ],
+      "flipkart_signals": [
+        "Top category choice for MBA aspirants and corporate professionals",
+        "High seasonal spikes during corporate promotion cycles"
+      ],
+      "recommended_keywords": [
+        "executive presence masterclass",
+        "high stakes communication",
+        "leadership persuasion skills",
+        "boardroom negotiation tactics",
+        "corporate charisma guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-02"
+    },
     {
       "id": "urban-rooftop-gardening-india-2026-12-01",
       "title": "The Concrete Jungle Harvest",
