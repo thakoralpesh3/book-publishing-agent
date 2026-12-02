@@ -213,7 +213,7 @@ def run_server(port: int = 8550, open_browser: bool = True, with_mobile_tunnel: 
                         return
             except Exception:
                 print(f"Port {port} is occupied by an unresponsive process. Freeing port...")
-                subprocess.run(f"fuser -k {port}/tcp 2>/dev/null || true", shell=True)
+                subprocess.run(["fuser", "-k", f"{port}/tcp"], stderr=subprocess.DEVNULL, stdout=subprocess.DEVNULL)
                 import time
                 time.sleep(1)
 

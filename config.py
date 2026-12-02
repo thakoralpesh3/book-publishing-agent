@@ -14,10 +14,9 @@ def _get_api_key():
     key = os.environ.get("GEMINI_API_KEY")
     if key:
         return key
-    for fallback_env in [
-        Path("/home/alpesh/youtube-agent/.env"),
-        Path("/home/alpesh/executive_os/.env"),
-    ]:
+    extra_envs = os.environ.get("FALLBACK_ENV_PATHS", "")
+    for raw_path in [p.strip() for p in extra_envs.split(",") if p.strip()]:
+        fallback_env = Path(raw_path)
         if fallback_env.exists():
             with open(fallback_env, "r", encoding="utf-8") as f:
                 for line in f:
