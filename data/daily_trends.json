@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-02 14:30:25 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-02 14:30)",
-  "total_trends": 37,
+  "last_updated": "2026-12-03 12:58:27 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-03 12:58)",
+  "total_trends": 43,
   "trends": [
+    {
+      "id": "how-to-draw-epic-dinosaurs-prehistoric-creatures-2026-12-03",
+      "title": "How to Draw Epic Dinosaurs & Prehistoric Creatures: Step-by-Step Drawing Guide for Kids",
+      "subtitle": "Easy Grid-Based Sketching Techniques for T-Rex, Triceratops, Pterodactyls, and Fossils",
+      "topic": "Comprehensive step-by-step drawing instructions for young artists to draw realistic and cartoon dinosaurs, including grid guides, fun prehistoric facts, and practice sketch pages.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Kids aged 6-12, parents, art teachers, and beginner young illustrators",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "#1 Mover in Children's Drawing Books (+340% velocity)",
+        "High organic search volume for 'dinosaur drawing book for kids'"
+      ],
+      "flipkart_signals": [
+        "Top trending kids activity book on Flipkart India",
+        "High search conversion in Tier-1 and Tier-2 educational categories"
+      ],
+      "recommended_keywords": [
+        "how to draw dinosaurs for kids",
+        "step by step dinosaur drawing book",
+        "dinosaur sketch guide kids",
+        "prehistoric art activity book",
+        "easy drawing for boys and girls"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-03"
+    },
+    {
+      "id": "the-30-day-anti-inflammatory-gut-reset-2026-12-03",
+      "title": "The 30-Day Anti-Inflammatory Gut Reset",
+      "subtitle": "A Practical Meal Prep and Science-Backed Blueprint to Heal Your Microbiome, Reduce Bloating, and Restore Daily Energy",
+      "topic": "Practical nutritional guide focusing on gut health, anti-inflammatory food protocols, 30-day meal prep plans, elimination strategies, and simple everyday recipes for digestive wellness.",
+      "category": "health",
+      "category_name": "Health, Fitness & Dieting",
+      "target_audience": "Adults suffering from digestive fatigue, inflammation, bloating, and wellness enthusiasts seeking natural immunity boosts",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Flipkart Hot Seller",
+      "amazon_signals": [
+        "Consistent Top 50 placement in Gut Health & Clinical Nutrition",
+        "Surge in organic search for 'anti inflammatory gut health meal plan'"
+      ],
+      "flipkart_signals": [
+        "High demand across Indian metro cities for gut health recipes",
+        "Strong wishlisting in health & self-care categories"
+      ],
+      "recommended_keywords": [
+        "anti inflammatory gut diet",
+        "microbiome healing meal plan",
+        "gut health nutrition guide",
+        "30 day meal prep bloating",
+        "digestive wellness cookbook"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-03"
+    },
+    {
+      "id": "the-dividend-freedom-playbook-2026-12-03",
+      "title": "The Dividend Freedom Playbook",
+      "subtitle": "How to Build a High-Yield Passive Cash-Flow Stock Portfolio from Scratch",
+      "topic": "Step-by-step strategies for investing in dividend growth stocks, REITs, and ETFs to build predictable passive cash flow and achieve early financial independence.",
+      "category": "wealth",
+      "category_name": "Personal Finance & Investing",
+      "target_audience": "Retail investors, young working professionals, and early retirees looking for sustainable passive income strategies",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rapidly rising ranking in Stocks & Wealth Management",
+        "High keyword search volume for 'dividend investing for beginners'"
+      ],
+      "flipkart_signals": [
+        "Surge in personal finance interest on Flipkart India Hub",
+        "Strong demand for stock market & passive income books"
+      ],
+      "recommended_keywords": [
+        "dividend growth investing guide",
+        "passive income stock portfolio",
+        "financial freedom dividends",
+        "dividend aristocrats playbook",
+        "building wealth cash flow stocks"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-03"
+    },
+    {
+      "id": "private-ai-and-local-llms-guide-2026-12-03",
+      "title": "Private AI & Local LLMs",
+      "subtitle": "Build, Deploy, and Fine-Tune Secure Offline AI Models on Personal Hardware",
+      "topic": "Comprehensive practical handbook for setting up local open-source LLMs (Ollama, LM Studio), protecting data privacy, running local agents, and fine-tuning custom models without cloud dependencies.",
+      "category": "tech",
+      "category_name": "Computers & Technology",
+      "target_audience": "Software engineers, data privacy enthusiasts, tech consultants, and developers wanting cloud-free AI capabilities",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Tech Movers & Shakers",
+      "amazon_signals": [
+        "Breakout tech search term 'run local LLMs offline'",
+        "High pre-order interest in open-source AI architecture"
+      ],
+      "flipkart_signals": [
+        "Increasing demand for computer science and AI development titles",
+        "High purchase conversion among engineering students and IT professionals"
+      ],
+      "recommended_keywords": [
+        "local llm setup guide",
+        "private ai privacy book",
+        "run open source ai offline",
+        "ollama and local ai handbook",
+        "fine tuning local models"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-03"
+    },
+    {
+      "id": "tame-the-scattered-brain-adhd-focus-2026-12-03",
+      "title": "Tame the Scattered Brain",
+      "subtitle": "Daily Focus Protocols, Executive Functioning Hacks, and Habit Systems for Adults with ADHD",
+      "topic": "Actionable neurodivergent-friendly strategies to overcome task paralysis, manage time, eliminate brain fog, and build friction-free daily routines.",
+      "category": "mindset",
+      "category_name": "Self-Help & Neurodiversity",
+      "target_audience": "Adults diagnosed with or suspecting ADHD, busy professionals feeling overwhelmed, and productivity enthusiasts",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Dominating Top 20 in Neuropsychology & Adult Self-Help",
+        "High customer engagement on action-oriented executive function workbooks"
+      ],
+      "flipkart_signals": [
+        "Trending search item for self-improvement and mental health",
+        "High repeat purchase rate in personal growth category"
+      ],
+      "recommended_keywords": [
+        "adult adhd focus hacks",
+        "executive dysfunction workbook",
+        "tame executive paralysis adhd",
+        "productivity for neurodivergent adults",
+        "adhd daily routine planner guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-03"
+    },
+    {
+      "id": "kid-entrepreneur-money-skills-guide-2026-12-03",
+      "title": "Kid Entrepreneur: How to Start Your First Business and Master Money Skills",
+      "subtitle": "A Fun Guide to Launching Small Ventures, Saving, Budgeting, and Smart Financial Habits",
+      "topic": "Engaging real-world guide for young readers covering micro-business ideas, simple budgeting, saving strategies, investing basics, and entrepreneurial mindset skills.",
+      "category": "kids",
+      "category_name": "Children's Money & Business",
+      "target_audience": "Children aged 8-14, homeschoolers, parents teaching financial literacy, and young aspiring innovators",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Flipkart Hot Seller",
+      "amazon_signals": [
+        "Strong demand spike in youth business & financial literacy",
+        "High gifting category velocity during school breaks and holidays"
+      ],
+      "flipkart_signals": [
+        "Top recommended educational gift title on Flipkart India",
+        "Strong buyer feedback from parents and school tutors"
+      ],
+      "recommended_keywords": [
+        "kid entrepreneur guide",
+        "financial literacy for kids",
+        "money skills for young teens",
+        "how to start a business kids",
+        "fun money management for children"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-03"
+    },
     {
       "id": "how-to-draw-mythical-dragons-and-legendary-creatures-2026-12",
       "title": "How to Draw Mythical Dragons & Legendary Creatures",
