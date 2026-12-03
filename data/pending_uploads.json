@@ -534,17 +534,17 @@
       "slug": "how_to_draw_cute_animals___fun_doodles_for_kids",
       "platform": "kdp",
       "title": "how_to_draw_cute_animals___fun_doodles_for_kids",
-      "status": "in_progress",
-      "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
-      "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "status": "pending",
+      "error_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
+      "failure_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
       "failure_stage": "upload",
       "created_at": "2026-11-22 12:38:29",
-      "last_attempt": "2026-12-03 18:26:55",
-      "last_attempt_at": "2026-12-03 18:26:55",
-      "retry_count": 34,
-      "attempts": 34,
+      "last_attempt": "2026-12-03 18:30:14",
+      "last_attempt_at": "2026-12-03 18:30:14",
+      "retry_count": 35,
+      "attempts": 35,
       "max_retries": 5,
-      "next_retry_at": 1796243417.0580032,
+      "next_retry_at": 1796306414.091594,
       "artifacts": {
         "interior_pdf": true,
         "cover_pdf": true,
@@ -559,7 +559,7 @@
         "flipkart_excel",
         "amazon_md"
       ],
-      "auth_required": true
+      "auth_required": false
     },
     {
       "id": "pending_kdp_how_to_draw_cute_animals__step-by-step_easy_drawin_1795331342",
@@ -567,17 +567,17 @@
       "slug": "how_to_draw_cute_animals__step-by-step_easy_drawin",
       "platform": "kdp",
       "title": "how_to_draw_cute_animals__step-by-step_easy_drawin",
-      "status": "in_progress",
-      "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
-      "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "status": "pending",
+      "error_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
+      "failure_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
       "failure_stage": "upload",
       "created_at": "2026-11-22 12:39:02",
-      "last_attempt": "2026-12-03 18:26:57",
-      "last_attempt_at": "2026-12-03 18:26:57",
-      "retry_count": 33,
-      "attempts": 33,
+      "last_attempt": "2026-12-03 18:30:38",
+      "last_attempt_at": "2026-12-03 18:30:38",
+      "retry_count": 34,
+      "attempts": 34,
       "max_retries": 5,
-      "next_retry_at": 1796243460.7571127,
+      "next_retry_at": 1796306438.4678416,
       "artifacts": {
         "interior_pdf": true,
         "cover_pdf": true,
@@ -592,7 +592,7 @@
         "flipkart_excel",
         "amazon_md"
       ],
-      "auth_required": true
+      "auth_required": false
     },
     {
       "id": "pending_flipkart_how_to_draw_cute_animals___fun_doodles_for_kids_1795331608",
@@ -699,17 +699,17 @@
       "slug": "the_sip_wealth_blueprint",
       "platform": "kdp",
       "title": "the_sip_wealth_blueprint",
-      "status": "in_progress",
-      "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
-      "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "status": "pending",
+      "error_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
+      "failure_reason": "Amazon KDP upload interrupted: form_not_ready: Amazon KDP paperback form was not found on current page. Please verify your KDP account login via 'python3 uploader/login_seller_portals.py kdp'.",
       "failure_stage": "upload",
       "created_at": "2026-11-27 01:32:45",
-      "last_attempt": "2026-12-03 18:27:00",
-      "last_attempt_at": "2026-12-03 18:27:00",
-      "retry_count": 24,
-      "attempts": 24,
+      "last_attempt": "2026-12-03 18:31:01",
+      "last_attempt_at": "2026-12-03 18:31:01",
+      "retry_count": 25,
+      "attempts": 25,
       "max_retries": 5,
-      "next_retry_at": 1796243514.277299,
+      "next_retry_at": 1796306461.7135859,
       "artifacts": {
         "interior_pdf": true,
         "cover_pdf": true,
@@ -724,7 +724,7 @@
         "flipkart_excel",
         "amazon_md"
       ],
-      "auth_required": true
+      "auth_required": false
     },
     {
       "id": "pending_kdp_the_ai-augmented_professional_1795878634",
