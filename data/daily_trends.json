@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-03 12:58:27 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-03 12:58)",
-  "total_trends": 43,
+  "last_updated": "2026-12-04 18:15:12 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-04 18:15)",
+  "total_trends": 49,
   "trends": [
+    {
+      "id": "urban-micro-farming-vertical-gardening-2026-12-04",
+      "title": "The Vertical Harvest",
+      "subtitle": "Mastering Apartment-Based Hydroponics and Micro-Greens for Sustainable Living",
+      "topic": "A practical guide for urban dwellers to set up vertical hydroponic systems, grow micro-greens in small spaces, and achieve food self-sufficiency in high-density Indian cities.",
+      "category": "health",
+      "category_name": "Sustainable Living & Wellness",
+      "target_audience": "Urban professionals, health-conscious apartment dwellers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search volume for home gardening",
+        "High conversion on sustainable lifestyle books"
+      ],
+      "flipkart_signals": [
+        "Increased demand for DIY home kits",
+        "Growing interest in organic food sourcing"
+      ],
+      "recommended_keywords": [
+        "urban gardening",
+        "hydroponics for beginners",
+        "microgreens guide",
+        "apartment farming",
+        "sustainable living"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-04"
+    },
+    {
+      "id": "neuro-divergent-focus-habit-design-2026-12-04",
+      "title": "The ADHD Executive Function Toolkit",
+      "subtitle": "Customized Habit Loops and Sensory-Friendly Productivity Systems",
+      "topic": "A specialized productivity guide designed for neurodivergent brains, focusing on sensory regulation, executive function hacks, and non-linear task management.",
+      "category": "mindset",
+      "category_name": "Personal Development",
+      "target_audience": "Neurodivergent professionals, students, and adults seeking focus",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High engagement in neurodiversity wellness",
+        "Consistent growth in productivity niche"
+      ],
+      "flipkart_signals": [
+        "Trending search for focus-related self-help",
+        "High book sales in psychology category"
+      ],
+      "recommended_keywords": [
+        "ADHD productivity",
+        "executive function hacks",
+        "neurodivergent focus",
+        "habit design",
+        "sensory friendly work"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-04"
+    },
+    {
+      "id": "kids-mythical-mandala-coloring-2026-12-04",
+      "title": "Enchanted Mandalas: Mythical Creatures Edition",
+      "subtitle": "A Mindfulness Coloring Journey for Creative Kids",
+      "topic": "An intricate activity book featuring mythical creatures integrated into circular mandala patterns to promote focus and relaxation in children aged 7-12.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Children aged 7-12, parents seeking screen-free activities",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for mindfulness activity books",
+        "Seasonal spike in creative gift items"
+      ],
+      "flipkart_signals": [
+        "Strong performance in the kids' stationery and activity segment",
+        "High search volume for coloring books"
+      ],
+      "recommended_keywords": [
+        "mandala coloring for kids",
+        "mythical creature activity book",
+        "mindfulness for children",
+        "creative art book",
+        "screen-free kids activities"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-04"
+    },
+    {
+      "id": "ai-assisted-career-pivot-strategies-2026-12-04",
+      "title": "The Career Pivot Protocol",
+      "subtitle": "Leveraging AI for Resume Optimization and Skill-Gap Analysis",
+      "topic": "A strategic manual on using generative AI tools to audit current skills, identify high-growth career paths, and automate the job application process for 2027.",
+      "category": "tech",
+      "category_name": "Career & Technology",
+      "target_audience": "Mid-career professionals, job seekers in tech",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High interest in career transition guides",
+        "AI-integrated professional development is trending"
+      ],
+      "flipkart_signals": [
+        "Rising demand for competitive exam and career growth books",
+        "High engagement with tech-career content"
+      ],
+      "recommended_keywords": [
+        "career pivot",
+        "AI for job search",
+        "resume optimization",
+        "skill gap analysis",
+        "career growth strategy"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-04"
+    },
+    {
+      "id": "financial-literacy-for-gen-z-india-2026-12-04",
+      "title": "The First Salary Playbook",
+      "subtitle": "Smart Tax, Credit, and Investment Strategies for Young Indian Earners",
+      "topic": "A localized financial guide for Gen Z in India, covering tax-saving instruments, building a credit score, and starting early investments in the Indian market.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "First-time job holders, Gen Z in India",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for Indian-centric finance books",
+        "Significant growth in Gen Z financial literacy"
+      ],
+      "flipkart_signals": [
+        "Top-selling category in business and money",
+        "Strong interest in investment guides for youth"
+      ],
+      "recommended_keywords": [
+        "financial literacy for youth",
+        "first salary guide",
+        "Indian tax saving",
+        "investing for beginners",
+        "money management India"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-04"
+    },
+    {
+      "id": "circadian-rhythm-biohacking-2026-12-04",
+      "title": "The Sleep-Energy Reset",
+      "subtitle": "Biohacking Your Circadian Rhythm for Peak Morning Performance",
+      "topic": "A science-backed guide to optimizing sleep quality, light exposure, and morning routines to eliminate fatigue and maximize cognitive output throughout the day.",
+      "category": "health",
+      "category_name": "Wellness & Biohacking",
+      "target_audience": "High-performance professionals, shift workers, health enthusiasts",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search for sleep optimization",
+        "High interest in biohacking trends"
+      ],
+      "flipkart_signals": [
+        "Growing category for self-improvement and health",
+        "High demand for wellness literature"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm",
+        "sleep optimization",
+        "biohacking for energy",
+        "morning routine",
+        "fatigue management"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-04"
+    },
     {
       "id": "how-to-draw-epic-dinosaurs-prehistoric-creatures-2026-12-03",
       "title": "How to Draw Epic Dinosaurs & Prehistoric Creatures: Step-by-Step Drawing Guide for Kids",
