@@ -324,6 +324,23 @@ class TestPendingUploadQueue(unittest.TestCase):
                 res_forced = self.queue.process_pending_queue(force=True)
                 self.assertEqual(res_forced.get("dispatched_count"), 1)
 
+    def test_12_one_active_upload_per_platform_per_pass(self):
+        """Verify process_pending_queue dispatches at most one job per platform at a time."""
+        slug2 = "test-second-book-same-platform"
+        book_dir2 = self.output_dir / slug2
+        book_dir2.mkdir(parents=True, exist_ok=True)
+        (book_dir2 / "listing_metadata.json").write_text('{"title": "Second Book"}', encoding="utf-8")
+
+        self.queue.add_or_update(slug=self.slug, platform="kdp", failure_reason="Timeout")
+        self.queue.add_or_update(slug=slug2, platform="kdp", failure_reason="Timeout")
+
+        with patch.object(self.queue, "is_platform_healthy", return_value=True):
+            with patch("uploader.upload_manager.start_upload_job", return_value="job-kdp-single") as mock_start:
+                res = self.queue.process_pending_queue(force=True)
+                self.assertEqual(res.get("dispatched_count"), 1)
+                self.assertEqual(mock_start.call_count, 1)
+                self.assertTrue(any("already has an active upload in progress" in s.get("reason", "") for s in res.get("skipped", [])))
+
 
 if __name__ == "__main__":
     unittest.main()
