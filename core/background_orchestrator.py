@@ -365,7 +365,7 @@ class BackgroundPublishingOrchestrator:
             dispatched_count = 0
             try:
                 from uploader.pending_queue import pending_queue
-                pq_res = pending_queue.process_pending_queue(force=True)
+                pq_res = pending_queue.process_pending_queue(force=False)
                 dispatched_count = pq_res.get("dispatched_count", 0)
                 if dispatched_count > 0:
                     logger.info(f"🚀 Dispatched {dispatched_count} pending book upload(s) during cooldown check.")

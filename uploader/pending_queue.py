@@ -351,12 +351,21 @@ class PendingUploadQueue:
         now = time.time()
         dispatched = []
         skipped = []
+        active_platforms = {i.get("platform") for i in self.list_items(status="in_progress")}
 
         for item in pending_items:
             slug = item["slug"]
             platform = item["platform"]
             queue_id = item["queue_id"]
             next_retry = item.get("next_retry_at", 0)
+
+            if platform in active_platforms:
+                skipped.append({
+                    "queue_id": queue_id,
+                    "slug": slug,
+                    "reason": f"Platform {platform.upper()} already has an active upload in progress"
+                })
+                continue
 
             # Skip unattended background retries once max_retries reached on auth/credentials blocks
             reason_l = str(item.get("error_reason") or "").lower()
@@ -406,6 +415,7 @@ class PendingUploadQueue:
                     "slug": slug,
                     "platform": platform
                 })
+                active_platforms.add(platform)
                 logger.info(f"Dispatched auto-retry job {job_id} for pending upload {slug} ({platform})")
             except Exception as e:
                 logger.exception(f"Failed to dispatch retry for {slug}: {e}")
