@@ -10,6 +10,7 @@ import time
 from pathlib import Path
 from typing import Dict, Any, List, Optional, Callable
 from playwright.sync_api import sync_playwright, Page
+import config
 
 logger = logging.getLogger(__name__)
 
@@ -214,6 +215,7 @@ class FlipkartAssistant:
                 context = p.chromium.launch_persistent_context(
                     user_data_dir=str(self.user_data_dir),
                     headless=effective_headless,
+                    user_agent=config.PERSISTENT_BROWSER_UA,
                     viewport={"width": 1366, "height": 900},
                     args=["--start-maximized", "--no-sandbox", "--disable-gpu", "--disable-software-rasterizer", "--disable-dev-shm-usage"]
                 )

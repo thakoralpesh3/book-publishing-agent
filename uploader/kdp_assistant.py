@@ -12,6 +12,7 @@ import time
 from pathlib import Path
 from typing import Dict, Any, Optional, Callable, List
 from playwright.sync_api import sync_playwright, Page, BrowserContext
+import config
 
 logger = logging.getLogger(__name__)
 
@@ -70,6 +71,7 @@ class KDPAssistant:
             context = p.chromium.launch_persistent_context(
                 user_data_dir=str(self.user_data_dir),
                 headless=effective_headless,
+                user_agent=config.PERSISTENT_BROWSER_UA,
                 viewport={"width": 1366, "height": 900},
                 args=["--start-maximized", "--no-sandbox", "--disable-gpu", "--disable-software-rasterizer", "--disable-dev-shm-usage"]
             )
@@ -107,7 +109,10 @@ class KDPAssistant:
                             try:
                                 create_btn.first.click(no_wait_after=True)
                                 target_choice = "Create paperback" if book_type == "paperback" else "Create eBook"
-                                choice_btn = page.locator(f"button:has-text('{target_choice}'), a:has-text('{target_choice}')")
+                                target_href = "title-setup/paperback" if book_type == "paperback" else "title-setup/kindle"
+                                choice_btn = page.locator(
+                                    f"a[href*='{target_href}'], button:has-text('{target_choice}'), a:has-text('{target_choice}')"
+                                )
                                 choice_btn.first.wait_for(state="visible", timeout=25000)
                                 choice_btn.first.click(no_wait_after=True)
                                 for _ in range(25):

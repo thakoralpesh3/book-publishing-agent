@@ -146,4 +146,9 @@ FLIPKART_LOCATION_ID = os.environ.get("FLIPKART_LOCATION_ID", "")
 FLIPKART_SANDBOX = os.environ.get("FLIPKART_SANDBOX", "").lower() in ("1", "true", "yes")
 FLIPKART_SHIPPING_PROVIDER = os.environ.get("FLIPKART_SHIPPING_PROVIDER", "FLIPKART")
 
+# Consistent desktop browser identity shared across interactive login and headless runs
+PERSISTENT_BROWSER_UA = (
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 

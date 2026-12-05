@@ -7,6 +7,11 @@ import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
+ROOT_DIR = Path(__file__).resolve().parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+import config
+
 PROFILES = {
     "kdp": (Path.home() / ".cache" / "pub_agent_kdp_profile", "https://kdp.amazon.com/en_US/title-setup/paperback/new/details"),
     "amazon": (Path.home() / ".cache" / "pub_agent_kdp_profile", "https://kdp.amazon.com/en_US/title-setup/paperback/new/details"),
@@ -42,7 +47,8 @@ def open_session(platform: str):
         context = p.chromium.launch_persistent_context(
             user_data_dir=str(profile_dir),
             headless=False,
-            viewport={"width": 1280, "height": 800},
+            user_agent=config.PERSISTENT_BROWSER_UA,
+            viewport={"width": 1366, "height": 900},
             args=["--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage"]
         )
         page = context.new_page()
