@@ -219,21 +219,37 @@ class FlipkartAssistant:
                 )
                 page = context.new_page()
                 try:
-                    log("Navigating to Flipkart Seller Hub (https://seller.flipkart.com/)...", 20)
+                    log("Navigating to Flipkart Seller Hub (https://seller.flipkart.com/index.html#dashboard)...", 20)
                     try:
-                        page.goto("https://seller.flipkart.com/", timeout=60000, wait_until="domcontentloaded")
+                        page.goto("https://seller.flipkart.com/index.html#dashboard", timeout=45000, wait_until="commit")
                     except Exception as e:
                         log(f"Navigation notice: {e}")
 
-                    time.sleep(5)
+                    # Wait up to 25s for the Flipkart React SPA to hydrate instead of fixed 5s sleep
+                    is_logged_in = False
+                    for _ in range(25):
+                        time.sleep(1)
+                        cur_url = page.url or ""
+                        cur_title = ""
+                        try:
+                            cur_title = page.title() or ""
+                        except Exception:
+                            pass
+                        has_visible_login = False
+                        try:
+                            has_visible_login = page.locator("button:has-text('Login'):visible, a:has-text('Login'):visible").count() > 0
+                        except Exception:
+                            pass
+                        if ("dashboard" in cur_url or "my-listings" in cur_url or "listings-management" in cur_url or "Seller Dashboard" in cur_title) and not has_visible_login and "Become an Online Seller" not in cur_title:
+                            is_logged_in = True
+                            break
+                        if has_visible_login or "Become an Online Seller" in cur_title:
+                            break
 
-                    # Check if seller is logged in (dashboard presence and absence of guest marketing/login triggers)
-                    has_login_btn = page.locator("button:has-text('Login'), a:has-text('Login')").count() > 0
-                    is_logged_in = ("dashboard" in page.url or "my-listings" in page.url) and not has_login_btn and "Sell Online" not in page.title() and "Become an Online Seller" not in page.title()
                     if not is_logged_in and not effective_headless:
                         log("Action Required: Please complete Flipkart Seller Hub login in browser...", 30)
                         try:
-                            page.wait_for_url(lambda u: "dashboard" in u or "my-listings" in u, timeout=120000)
+                            page.wait_for_url(lambda u: "dashboard" in u or "my-listings" in u or "listings-management" in u, timeout=120000)
                             log("✅ Flipkart Seller login confirmed!", 45)
                             is_logged_in = True
                         except Exception:
@@ -243,10 +259,23 @@ class FlipkartAssistant:
                         session_error = "login_required: Flipkart Seller Hub sign-in is required to access bulk catalog ingestion. Run 'python3 uploader/login_seller_portals.py flipkart' to log in."
                         log(f"🔑 {session_error}", 30)
                     else:
-                        log("Navigating towards Bulk Listings Catalog Ingestion...", 60)
+                        log("Navigating towards Listings Management / Bulk Catalog Ingestion...", 60)
                         try:
-                            page.goto("https://seller.flipkart.com/index.html#dashboard/my-listings/bulk-listings", timeout=30000)
-                            time.sleep(3)
+                            page.goto("https://seller.flipkart.com/index.html#dashboard/listings-management?listingState=ACTIVE", timeout=45000, wait_until="commit")
+                            time.sleep(5)
+                        except Exception:
+                            pass
+
+                        # Open Add New / Bulk Listing flow if present on Listings Management
+                        try:
+                            add_btn = page.locator(
+                                "button:has-text('Add New Listing'):visible, a:has-text('Add New Listing'):visible, "
+                                "button:has-text('Add Listings in Bulk'):visible, a:has-text('Add Listings in Bulk'):visible, "
+                                "button:has-text('Bulk'):visible"
+                            )
+                            if add_btn.count() > 0 and page.locator("input[type='file']").count() == 0:
+                                add_btn.first.click()
+                                time.sleep(3)
                         except Exception:
                             pass
 
