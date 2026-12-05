@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-04 18:15:12 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-04 18:15)",
-  "total_trends": 49,
+  "last_updated": "2026-12-05 17:13:18 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-05 17:13)",
+  "total_trends": 55,
   "trends": [
+    {
+      "id": "vedic-math-speed-mastery-for-kids-2026-12-05",
+      "title": "Vedic Math Speed Mastery",
+      "subtitle": "Unlock Mental Calculation Secrets for Rapid Problem Solving",
+      "topic": "Step-by-step guide to ancient Indian mathematical techniques for students aged 8-14 to improve speed and accuracy in arithmetic.",
+      "category": "kids",
+      "category_name": "Educational Activity",
+      "target_audience": "Parents of primary and middle school students",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for competitive exam prep",
+        "Rising interest in homeschooling resources"
+      ],
+      "flipkart_signals": [
+        "Consistent demand for school-supplementary workbooks",
+        "High conversion on educational non-fiction"
+      ],
+      "recommended_keywords": [
+        "vedic math for kids",
+        "mental math tricks",
+        "fast calculation",
+        "math speed mastery",
+        "abacus alternative"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-05"
+    },
+    {
+      "id": "the-longevity-kitchen-india-2026-12-05",
+      "title": "The Longevity Kitchen India",
+      "subtitle": "Traditional Ayurvedic Superfoods for Modern Metabolic Health",
+      "topic": "A nutritional guide focusing on indigenous Indian superfoods (millets, moringa, turmeric) to combat modern lifestyle diseases.",
+      "category": "health",
+      "category_name": "Wellness & Nutrition",
+      "target_audience": "Urban professionals aged 30-50",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in interest for millet-based diets",
+        "High engagement with holistic health content"
+      ],
+      "flipkart_signals": [
+        "Trending category in regional health literature",
+        "High demand for diet-specific cookbooks"
+      ],
+      "recommended_keywords": [
+        "ayurvedic nutrition",
+        "millet recipes",
+        "metabolic health",
+        "indian superfoods",
+        "longevity diet"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-05"
+    },
+    {
+      "id": "zero-waste-home-hacks-2026-12-05",
+      "title": "The Zero-Waste Home Hacks",
+      "subtitle": "Practical Strategies for Sustainable Living in Small Spaces",
+      "topic": "Actionable DIY guide to reducing household plastic, composting in apartments, and sustainable minimalism.",
+      "category": "health",
+      "category_name": "Sustainable Living",
+      "target_audience": "Eco-conscious urban dwellers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search for sustainable lifestyle guides",
+        "Growth in eco-friendly home decor interest"
+      ],
+      "flipkart_signals": [
+        "Increased demand for DIY and home improvement books",
+        "High interest in sustainable living products"
+      ],
+      "recommended_keywords": [
+        "zero waste living",
+        "sustainable home",
+        "plastic free lifestyle",
+        "eco friendly hacks",
+        "minimalism guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-05"
+    },
+    {
+      "id": "the-remote-leadership-handbook-2026-12-05",
+      "title": "The Remote Leadership Handbook",
+      "subtitle": "Managing High-Performance Distributed Teams in the Hybrid Era",
+      "topic": "Communication frameworks and management strategies for leaders managing global remote teams.",
+      "category": "tech",
+      "category_name": "Business & Career",
+      "target_audience": "Team leads and startup managers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for remote work management literature",
+        "Growth in professional development niche"
+      ],
+      "flipkart_signals": [
+        "Strong performance in business and management category",
+        "High interest in career growth resources"
+      ],
+      "recommended_keywords": [
+        "remote leadership",
+        "hybrid team management",
+        "distributed team success",
+        "virtual management",
+        "work from home productivity"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-05"
+    },
+    {
+      "id": "mandala-meditation-art-therapy-2026-12-05",
+      "title": "Mandala Meditation Art Therapy",
+      "subtitle": "Stress-Relief Patterns for Mindfulness and Focus",
+      "topic": "A collection of intricate, hand-drawn mandala patterns designed for adult stress relief and cognitive focus.",
+      "category": "mindset",
+      "category_name": "Activity & Wellness",
+      "target_audience": "Stressed professionals and students",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Consistent top-seller in adult coloring/activity",
+        "High giftability factor"
+      ],
+      "flipkart_signals": [
+        "Strong demand for wellness-focused activity books",
+        "High repeat purchase rate"
+      ],
+      "recommended_keywords": [
+        "mandala coloring book",
+        "art therapy",
+        "stress relief",
+        "mindfulness activity",
+        "meditation patterns"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-05"
+    },
+    {
+      "id": "the-side-hustle-tax-guide-2026-12-05",
+      "title": "The Side Hustle Tax Guide",
+      "subtitle": "Essential Financial Compliance for Freelancers and Creators",
+      "topic": "A simplified guide to managing income tax, GST, and business expenses for Indian freelancers and digital creators.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Freelancers, content creators, and solopreneurs",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for gig economy finance",
+        "Rising interest in tax planning for creators"
+      ],
+      "flipkart_signals": [
+        "Strong demand for financial literacy books",
+        "High interest in professional growth niche"
+      ],
+      "recommended_keywords": [
+        "freelance tax guide",
+        "side hustle finance",
+        "creator economy tax",
+        "gst for freelancers",
+        "financial planning for creators"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-05"
+    },
     {
       "id": "urban-micro-farming-vertical-gardening-2026-12-04",
       "title": "The Vertical Harvest",
