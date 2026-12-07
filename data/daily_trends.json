@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-05 17:13:18 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-05 17:13)",
-  "total_trends": 55,
+  "last_updated": "2026-12-07 17:54:17 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-07 17:54)",
+  "total_trends": 61,
   "trends": [
+    {
+      "id": "roar-and-draw-dinosaurs-step-by-step-sketching-2026-12-07",
+      "title": "Roar & Draw Dinosaurs",
+      "subtitle": "Step-by-Step Prehistoric Sketching for Young Artists",
+      "topic": "An engaging step-by-step drawing activity book teaching kids how to sketch popular dinosaurs like T-Rex, Triceratops, and Velociraptor using simple shapes and grids.",
+      "category": "kids",
+      "category_name": "Children's Activity & Drawing",
+      "target_audience": "Kids aged 6-12, parents, and elementary art educators",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 0,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Flipkart Hot Trend",
+      "amazon_signals": [
+        "High keyword search volume in children's drawing books",
+        "Surge in interactive educational paperbacks"
+      ],
+      "flipkart_signals": [
+        "Top seller category for school activity books",
+        "High demand for illustrated instructional guides"
+      ],
+      "recommended_keywords": [
+        "dinosaur drawing book for kids",
+        "how to draw dinosaurs step by step",
+        "kids art activity book",
+        "prehistoric sketching",
+        "drawing guide for children"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-07"
+    },
+    {
+      "id": "the-sip-superhighway-mastering-mutual-funds-and-wealth-2026-",
+      "title": "The SIP Superhighway",
+      "subtitle": "Mastering Mutual Funds, Compounding, and Long-Term Wealth Creation in India",
+      "topic": "A comprehensive, practical guide on leveraging Systematic Investment Plans (SIPs), index funds, and tax-saving equity instruments to build a robust financial portfolio.",
+      "category": "wealth",
+      "category_name": "Personal Finance & Investing",
+      "target_audience": "Salaried professionals, millennials, and first-time investors in India",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 10,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Massive surge in personal finance searches across South Asia",
+        "High reader demand for localized mutual fund strategies"
+      ],
+      "flipkart_signals": [
+        "Trending in business and investment categories",
+        "Strong preference for actionable wealth guides"
+      ],
+      "recommended_keywords": [
+        "sip investment guide",
+        "mutual funds for beginners",
+        "wealth creation India",
+        "personal finance books",
+        "investing in stocks and mutual funds"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-07"
+    },
+    {
+      "id": "digital-detox-and-deep-work-reclaiming-focus-2026-12-07",
+      "title": "Digital Detox & Deep Work",
+      "subtitle": "Reclaiming Focus, Reducing Screen Time, and Mastering Attention in an Overstimulated World",
+      "topic": "A tactical workbook and guide designed to help readers audit their digital consumption, break social media addiction, and establish uninterrupted deep work blocks.",
+      "category": "mindset",
+      "category_name": "Productivity & Habit Design",
+      "target_audience": "Knowledge workers, students, and professionals struggling with burnout and distraction",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Movers & Shakers",
+      "amazon_signals": [
+        "Exponential rise in focus and productivity book sales",
+        "High wishlist additions for anti-distraction manuals"
+      ],
+      "flipkart_signals": [
+        "Strong traction in self-improvement and psychology genres",
+        "Growing corporate wellness book purchases"
+      ],
+      "recommended_keywords": [
+        "digital detox guide",
+        "deep work habits",
+        "overcome phone addiction",
+        "focus and productivity workbook",
+        "attention economy survival"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-07"
+    },
+    {
+      "id": "ai-for-writers-and-marketers-practical-workflows-2026-12-07",
+      "title": "AI for Writers & Marketers",
+      "subtitle": "Practical Workflows, Automation Prompts, and Generative Tools for Content Creators",
+      "topic": "A hands-on professional guide detailing exact frameworks, multi-step prompt chains, and automated workflows using AI tools to scale content creation without losing authenticity.",
+      "category": "tech",
+      "category_name": "Technology & Artificial Intelligence",
+      "target_audience": "Freelance writers, digital marketers, copywriters, and entrepreneurs",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 7,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Continuous top rankings in AI business applications",
+        "High pre-order conversion rates for tech productivity guides"
+      ],
+      "flipkart_signals": [
+        "Rising category for professional upskilling and career guides",
+        "Popular among tech-savvy millennials"
+      ],
+      "recommended_keywords": [
+        "AI content creation",
+        "chatgpt marketing workflows",
+        "artificial intelligence for writers",
+        "digital marketing automation",
+        "generative AI prompts"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-07"
+    },
+    {
+      "id": "circadian-sleep-reset-optimizing-rest-and-longevity-2026-12-",
+      "title": "The Circadian Sleep Reset",
+      "subtitle": "Optimizing Rest, Circadian Rhythms, and Natural Energy for Maximum Longevity",
+      "topic": "An evidence-based health guide explaining how light exposure, evening routines, nutrition, and recovery protocols can radically improve sleep quality and cellular repair.",
+      "category": "health",
+      "category_name": "Health, Wellness & Longevity",
+      "target_audience": "Health-conscious adults, biohackers, and individuals suffering from sleep disturbances",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 9,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Flipkart Hot Trend",
+      "amazon_signals": [
+        "Sustained demand in holistic health and wellness categories",
+        "High search volume for sleep optimization solutions"
+      ],
+      "flipkart_signals": [
+        "Rapidly growing self-care and wellness book segment",
+        "Strong repeat purchases for health guides"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm reset",
+        "sleep optimization book",
+        "natural sleep remedies",
+        "wellness and longevity",
+        "better sleep habits"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-07"
+    },
+    {
+      "id": "mastering-the-boardroom-executive-presence-2026-12-07",
+      "title": "Mastering the Boardroom",
+      "subtitle": "Executive Presence, Persuasive Public Speaking, and High-Stakes Negotiation Skills",
+      "topic": "A career advancement guide offering actionable frameworks for developing executive presence, commanding attention in meetings, and negotiating promotions or high-value contracts.",
+      "category": "mindset",
+      "category_name": "Career & Professional Development",
+      "target_audience": "Mid-to-senior level managers, corporate climbers, and startup founders",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Movers & Shakers",
+      "amazon_signals": [
+        "High seasonal demand for professional growth and leadership books",
+        "Strong organic reviews for communication skill guides"
+      ],
+      "flipkart_signals": [
+        "Best-selling segment in corporate training and self-help",
+        "Popular corporate gifting book choice"
+      ],
+      "recommended_keywords": [
+        "executive presence guide",
+        "public speaking for professionals",
+        "high stakes negotiation",
+        "leadership and communication skills",
+        "career advancement book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-07"
+    },
     {
       "id": "vedic-math-speed-mastery-for-kids-2026-12-05",
       "title": "Vedic Math Speed Mastery",
