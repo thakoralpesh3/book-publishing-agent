@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-07 17:54:17 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-07 17:54)",
-  "total_trends": 61,
+  "last_updated": "2026-12-09 09:57:31 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-09 09:57)",
+  "total_trends": 67,
   "trends": [
+    {
+      "id": "how-to-draw-epic-dinosaurs-2026-12-09",
+      "title": "How to Draw Epic Dinosaurs",
+      "subtitle": "Step-by-Step Prehistoric Creature Sketching for Beginners and Young Artists",
+      "topic": "Easy step-by-step grid and shape drawing tutorials for T-Rex, Velociraptor, Triceratops, and flying pterosaurs with fun fossil facts.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Kids ages 6-12, parents, art teachers, and young dinosaur enthusiasts",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Movers & Shakers",
+      "amazon_signals": [
+        "220% surge in searches for 'dinosaur drawing book for boys 8-12'",
+        "High organic sales volume in KDP print activity books category"
+      ],
+      "flipkart_signals": [
+        "Top trending kids activity search term in Flipkart Books hub",
+        "High demand for non-screen weekend entertainment for children"
+      ],
+      "recommended_keywords": [
+        "how to draw dinosaurs",
+        "dinosaur drawing guide for kids",
+        "step by step drawing prehistoric beasts",
+        "kids sketch book dinosaur",
+        "easy dinosaur sketching"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-09"
+    },
+    {
+      "id": "the-sip-millionaire-blueprint-2026-12-09",
+      "title": "The SIP Millionaire Blueprint",
+      "subtitle": "Master Systematic Investment Plans, Asset Allocation, and Early Financial Freedom",
+      "topic": "Comprehensive practical guide to building long-term wealth through SIPs, equity mutual funds, index funds, step-up strategies, and disciplined compounding.",
+      "category": "wealth",
+      "category_name": "Personal Finance & Investing",
+      "target_audience": "Young professionals, retail investors, early career workers, and salaried employees",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 7,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Flipkart Top Seller",
+      "amazon_signals": [
+        "Strong demand for practical beginner investment strategy guides",
+        "High search intent for 'SIP investing for beginners 2026'"
+      ],
+      "flipkart_signals": [
+        "#1 trending personal finance search term across Indian metro cities",
+        "Consistent high volume of finance paperback orders"
+      ],
+      "recommended_keywords": [
+        "SIP investing guide",
+        "mutual fund investment book",
+        "systematic investment plan wealth",
+        "financial freedom compound interest",
+        "personal finance for salaried professionals"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-09"
+    },
+    {
+      "id": "deep-focus-protocol-2026-12-09",
+      "title": "The Deep Focus Protocol",
+      "subtitle": "Science-Backed Strategies to Reclaim Attention, Eliminate Distractions, and Master Monotasking",
+      "topic": "Neuroscience-based blueprint for overcoming smartphone addiction, managing digital fatigue, structuring hyper-focus blocks, and increasing daily cognitive output.",
+      "category": "mindset",
+      "category_name": "Self-Help & Productivity",
+      "target_audience": "Knowledge workers, entrepreneurs, students, and professionals dealing with brain fog and screen distraction",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 6,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Increased search volume for 'dopamine detox' and 'focus books'",
+        "High Kindle Unlimited page reads in productivity niche"
+      ],
+      "flipkart_signals": [
+        "Rising sales in student study aid and concentration improvement categories",
+        "High seller velocity for habit modification guides"
+      ],
+      "recommended_keywords": [
+        "deep focus techniques",
+        "dopamine detox book",
+        "how to stop procrastination",
+        "digital minimalism workflow",
+        "productivity protocols for professionals"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-09"
+    },
+    {
+      "id": "building-autonomous-ai-agents-2026-12-09",
+      "title": "Building Autonomous AI Agents",
+      "subtitle": "A Practical Developer's Guide to Multi-Agent Workflows, CrewAI, and Local LLMs",
+      "topic": "Hands-on implementation guide for software engineers and automation creators building custom AI agents, orchestration layers, and private enterprise LLM pipelines.",
+      "category": "tech",
+      "category_name": "Computer Science & Artificial Intelligence",
+      "target_audience": "Software developers, technical product managers, automation specialists, and AI enthusiasts",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Tech Bestseller Breakthrough",
+      "amazon_signals": [
+        "310% breakout search traffic for 'AI agents developer guide'",
+        "Strong demand for non-theoretical coding architecture books"
+      ],
+      "flipkart_signals": [
+        "High pre-order demand for practical tech programming manuals",
+        "Growing market among IT professionals in Indian tech hubs"
+      ],
+      "recommended_keywords": [
+        "autonomous AI agents book",
+        "CrewAI tutorial developer",
+        "local LLM deployment guide",
+        "building multi agent systems",
+        "practical AI engineering"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-09"
+    },
+    {
+      "id": "the-circadian-sleep-reset-2026-12-09",
+      "title": "The Circadian Sleep Reset",
+      "subtitle": "Optimize Your Biological Clock, Beat Insomnia, and Wake Up Charged Every Day",
+      "topic": "Evidence-backed wellness framework focusing on morning light exposure, evening chronotype alignment, diet timing, and biohacking deep sleep cycles.",
+      "category": "health",
+      "category_name": "Health, Diet & Biohacking",
+      "target_audience": "Biohackers, night owls, shift workers, busy executives, and people suffering from chronic fatigue",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 6,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Hot New Release",
+      "amazon_signals": [
+        "Surging search traffic for 'sleep architecture' and 'circadian rhythm fix'",
+        "High reviews and conversions for evidence-backed health titles"
+      ],
+      "flipkart_signals": [
+        "Growth in wellness and holistic health physical book orders",
+        "Strong customer feedback on lifestyle modification books"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm reset",
+        "how to fix sleep quality",
+        "biohacking deep sleep",
+        "natural cure for insomnia",
+        "energy optimization book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-09"
+    },
+    {
+      "id": "executive-communication-mastery-2026-12-09",
+      "title": "Executive Communication Mastery",
+      "subtitle": "Speak with Authority, Influence Stakeholders, and Command the Room",
+      "topic": "Career development manual covering high-stakes presentations, concise business writing, handling difficult corporate conversations, and developing executive presence.",
+      "category": "mindset",
+      "category_name": "Career & Leadership Development",
+      "target_audience": "Mid-level managers, corporate leaders, team leads, and aspiring executives",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 6,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Flipkart Hot Pick",
+      "amazon_signals": [
+        "Consistent high query volume for 'executive presence' and 'corporate communication'",
+        "Strong business bulk purchases for corporate training"
+      ],
+      "flipkart_signals": [
+        "Top tier category in professional development paperbacks",
+        "High conversion rates among MBA graduates and working professionals"
+      ],
+      "recommended_keywords": [
+        "executive communication skills",
+        "speak like a leader",
+        "corporate presentation mastery",
+        "business communication book",
+        "how to influence stakeholders"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-09"
+    },
     {
       "id": "roar-and-draw-dinosaurs-step-by-step-sketching-2026-12-07",
       "title": "Roar & Draw Dinosaurs",
