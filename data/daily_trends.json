@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-09 09:57:31 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-09 09:57)",
-  "total_trends": 67,
+  "last_updated": "2026-12-10 12:45:52 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-10 12:45)",
+  "total_trends": 73,
   "trends": [
+    {
+      "id": "zero-waste-kitchen-hacks-meal-prep-for-busy-professionals-20",
+      "title": "Zero-Waste Kitchen Hacks",
+      "subtitle": "Smart Meal Prep & Budget-Friendly Grocery Secrets for Busy Professionals",
+      "topic": "Practical strategies for weekly meal planning, food preservation techniques, reducing household food waste, and grocery budgeting tailored for working adults in metro areas.",
+      "category": "health",
+      "category_name": "Health & Nutrition",
+      "target_audience": "Urban working professionals aged 24-40 looking to save money and eat healthier",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for meal prep guides",
+        "Rising cost of living interest"
+      ],
+      "flipkart_signals": [
+        "Strong demand for sustainable living books",
+        "Popularity of budget cookbooks"
+      ],
+      "recommended_keywords": [
+        "zero waste kitchen",
+        "meal prep for busy professionals",
+        "grocery budget planner",
+        "food preservation guide",
+        "healthy meal planning"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-10"
+    },
+    {
+      "id": "the-freelance-gig-to-agency-scaling-blueprint-2026-12-10",
+      "title": "The Freelance-to-Agency Scaling Blueprint",
+      "subtitle": "How to Transform Your Solo Skillset Into a High-Margin Digital Business",
+      "topic": "Step-by-step framework for freelancers to productize services, hire remote contractors, build client pipelines, and transition from hourly billing to retainer models.",
+      "category": "wealth",
+      "category_name": "Wealth & Personal Finance",
+      "target_audience": "Freelancers, designers, writers, and independent consultants",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 10,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surging entrepreneurship category rank",
+        "High interest in solo business automation"
+      ],
+      "flipkart_signals": [
+        "Increasing B2B and business startup book sales",
+        "Popularity of career growth titles"
+      ],
+      "recommended_keywords": [
+        "freelance business guide",
+        "agency scaling playbook",
+        "productized services",
+        "client acquisition for freelancers",
+        "passive income business"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-10"
+    },
+    {
+      "id": "how-to-draw-dinosaurs-and-prehistoric-fossils-2026-12-10",
+      "title": "How to Draw Dinosaurs & Prehistoric Fossils",
+      "subtitle": "Step-by-Step Drawing and Fun Fact Guide for Kids & Young Artists",
+      "topic": "Easy-to-follow grid drawing and step-by-step sketching instructions for T-Rex, Triceratops, Raptors, and ancient fossils, paired with educational dinosaur trivia.",
+      "category": "kids",
+      "category_name": "Kids Activity & Drawing",
+      "target_audience": "Children aged 6-12 interested in paleontology and art",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 6,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Flipkart Seller Hub Hot Pick",
+      "amazon_signals": [
+        "Top Movers & Shakers in Children's Activity Books",
+        "High gift-season demand"
+      ],
+      "flipkart_signals": [
+        "Massive spike in kids learning and drawing books",
+        "Top category for school supply bundles"
+      ],
+      "recommended_keywords": [
+        "how to draw dinosaurs for kids",
+        "dinosaur drawing book",
+        "prehistoric art activity book",
+        "step by step drawing for kids",
+        "dinosaur fossils book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-10"
+    },
+    {
+      "id": "digital-detox-and-deep-focus-workbook-2026-12-10",
+      "title": "The Digital Detox & Deep Focus Workbook",
+      "subtitle": "Unplug, Reclaim Your Attention Span, and Beat Screen Addiction in 21 Days",
+      "topic": "Actionable exercises, habit trackers, and psychological frameworks to reduce smartphone screen time, eliminate digital distractions, and rebuild deep cognitive focus.",
+      "category": "mindset",
+      "category_name": "Mindset & Habits",
+      "target_audience": "Students, professionals, and digital workers suffering from burnout and distraction",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 7,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Growing self-help category subgenre",
+        "High demand for productivity workbooks"
+      ],
+      "flipkart_signals": [
+        "Strong student and young adult self-improvement segment",
+        "Workbook formats trending"
+      ],
+      "recommended_keywords": [
+        "digital detox workbook",
+        "deep focus habits",
+        "overcoming screen addiction",
+        "productivity and attention span",
+        "21 day mindset reset"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-10"
+    },
+    {
+      "id": "smart-home-automation-on-a-budget-2026-12-10",
+      "title": "Smart Home Automation on a Budget",
+      "subtitle": "DIY IoT Setups, Energy Saving Devices, and Voice Assistant Hacks for Everyday Living",
+      "topic": "Guide on setting up affordable smart plugs, automated lighting, security cameras, and energy monitors using popular ecosystem platforms without expensive contractors.",
+      "category": "tech",
+      "category_name": "Technology & Practical AI",
+      "target_audience": "Tech enthusiasts, homeowners, and renters looking for home efficiency",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 9,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for smart home and DIY tech manuals",
+        "Rising interest in energy-saving home tech"
+      ],
+      "flipkart_signals": [
+        "Popular electronics companion book category",
+        "High search trends for smart appliances"
+      ],
+      "recommended_keywords": [
+        "smart home automation guide",
+        "diy iot projects",
+        "affordable smart home setup",
+        "home energy saving tech",
+        "voice assistant hacks"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-10"
+    },
+    {
+      "id": "sleep-biohacking-and-circadian-reset-2026-12-10",
+      "title": "Sleep Biohacking & Circadian Reset",
+      "subtitle": "Science-Backed Protocols to Optimize Rest, Fix Insomnia, and Wake Up Energized",
+      "topic": "Comprehensive guide covering light exposure cycles, temperature optimization, nutrition for deep sleep, and tracking metrics to eliminate chronic fatigue.",
+      "category": "health",
+      "category_name": "Health & Wellness",
+      "target_audience": "Health-conscious adults, shift workers, and high-performers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Dominant health subgenre search growth",
+        "High conversion rates for wellness guides"
+      ],
+      "flipkart_signals": [
+        "Surging wellness and longevity book orders",
+        "Top seller in non-fiction health"
+      ],
+      "recommended_keywords": [
+        "sleep biohacking guide",
+        "circadian rhythm reset",
+        "cure insomnia naturally",
+        "deep sleep optimization",
+        "overcome chronic fatigue"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-10"
+    },
     {
       "id": "how-to-draw-epic-dinosaurs-2026-12-09",
       "title": "How to Draw Epic Dinosaurs",
