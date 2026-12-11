@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-10 12:45:52 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-10 12:45)",
-  "total_trends": 73,
+  "last_updated": "2026-12-11 13:44:29 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-11 13:44)",
+  "total_trends": 79,
   "trends": [
+    {
+      "id": "ai-assisted-career-pivot-2026-12-11",
+      "title": "The AI Career Architect",
+      "subtitle": "Leveraging Generative Tools to Transition into High-Growth Tech Roles in 2027",
+      "topic": "A practical guide on using AI agents to automate job searching, resume tailoring, and interview preparation for non-technical professionals entering the tech industry.",
+      "category": "tech",
+      "category_name": "Career & Technology",
+      "target_audience": "Mid-career professionals looking to switch industries",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for AI job search tools",
+        "Rising interest in career transition guides"
+      ],
+      "flipkart_signals": [
+        "Increased demand for professional development books in India",
+        "Growth in tech-upskilling category"
+      ],
+      "recommended_keywords": [
+        "AI career guide",
+        "job search automation",
+        "career pivot 2027",
+        "generative AI for work",
+        "tech transition"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-11"
+    },
+    {
+      "id": "micro-sip-wealth-building-2026-12-11",
+      "title": "The Micro-SIP Millionaire",
+      "subtitle": "Building Substantial Wealth Through Small, Automated Daily Investments",
+      "topic": "Strategies for Indian retail investors to leverage micro-SIPs, index funds, and automated wealth-building apps to achieve financial independence with minimal monthly capital.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Young Indian professionals and Gen Z investors",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Top trending finance topic in India",
+        "High engagement on passive income books"
+      ],
+      "flipkart_signals": [
+        "Massive surge in SIP-related search queries",
+        "Popularity of local investment guides"
+      ],
+      "recommended_keywords": [
+        "micro SIP",
+        "wealth building India",
+        "passive income strategies",
+        "automated investing",
+        "financial freedom"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-11"
+    },
+    {
+      "id": "mandala-dino-adventure-2026-12-11",
+      "title": "Mandala Dino Adventure",
+      "subtitle": "A Relaxing Coloring Journey Through Prehistoric Patterns",
+      "topic": "A unique blend of intricate mandala patterns integrated into dinosaur illustrations, designed for kids to improve focus and fine motor skills through creative coloring.",
+      "category": "kids",
+      "category_name": "Activity & Coloring",
+      "target_audience": "Kids aged 6-12",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High conversion for hybrid coloring books",
+        "Dinosaur niche remains evergreen"
+      ],
+      "flipkart_signals": [
+        "High demand for educational activity books",
+        "Trending gift items for children"
+      ],
+      "recommended_keywords": [
+        "dinosaur coloring book",
+        "mandala for kids",
+        "relaxing art for children",
+        "prehistoric patterns",
+        "creative activity book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-11"
+    },
+    {
+      "id": "circadian-rhythm-biohacking-2026-12-11",
+      "title": "The Circadian Reset",
+      "subtitle": "Optimizing Sleep, Energy, and Metabolism Through Natural Light and Timing",
+      "topic": "A science-backed guide to aligning daily habits, meal timing, and light exposure with the body's natural circadian rhythm to combat modern fatigue and metabolic issues.",
+      "category": "health",
+      "category_name": "Wellness & Biohacking",
+      "target_audience": "Health-conscious adults and shift workers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising interest in biohacking and sleep science",
+        "High-rated health trend"
+      ],
+      "flipkart_signals": [
+        "Growth in wellness and lifestyle book sales",
+        "Increased search for sleep improvement"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm",
+        "sleep optimization",
+        "biohacking for beginners",
+        "energy management",
+        "metabolic health"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-11"
+    },
+    {
+      "id": "deep-work-for-students-2026-12-11",
+      "title": "The Focused Student's Blueprint",
+      "subtitle": "Mastering Deep Work and Concentration in the Age of Digital Distraction",
+      "topic": "Practical techniques for students to build deep focus habits, manage digital screen time, and improve academic performance through structured concentration blocks.",
+      "category": "mindset",
+      "category_name": "Productivity & Focus",
+      "target_audience": "High school and college students",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for study productivity books",
+        "Trending topic in academic success"
+      ],
+      "flipkart_signals": [
+        "Strong student market for self-help",
+        "High search volume for exam preparation focus"
+      ],
+      "recommended_keywords": [
+        "deep work for students",
+        "study focus",
+        "concentration techniques",
+        "digital detox for students",
+        "academic success"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-11"
+    },
+    {
+      "id": "urban-balcony-herbalist-2026-12-11",
+      "title": "The Urban Balcony Herbalist",
+      "subtitle": "Growing and Using Medicinal Herbs in Small Spaces",
+      "topic": "A guide for urban dwellers to grow, harvest, and utilize medicinal herbs on small balconies to create natural home remedies and teas.",
+      "category": "health",
+      "category_name": "Wellness & Gardening",
+      "target_audience": "Urban residents interested in holistic health",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Growth in urban gardening and DIY wellness",
+        "High interest in natural remedies"
+      ],
+      "flipkart_signals": [
+        "Rising popularity of home gardening kits",
+        "Interest in sustainable living"
+      ],
+      "recommended_keywords": [
+        "balcony gardening",
+        "medicinal herbs",
+        "urban herbalism",
+        "home remedies",
+        "small space gardening"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-11"
+    },
     {
       "id": "zero-waste-kitchen-hacks-meal-prep-for-busy-professionals-20",
       "title": "Zero-Waste Kitchen Hacks",
