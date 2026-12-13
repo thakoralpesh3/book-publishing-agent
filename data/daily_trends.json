@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-11 13:44:29 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-11 13:44)",
-  "total_trends": 79,
+  "last_updated": "2026-12-13 08:36:11 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-13 08:36)",
+  "total_trends": 85,
   "trends": [
+    {
+      "id": "micro-habit-architecture-for-digital-nomads-2026-12-13",
+      "title": "The Micro-Habit Architecture",
+      "subtitle": "Engineering Deep Work Cycles for Remote Professionals in a Distraction-Heavy World",
+      "topic": "A guide on building 15-minute focus blocks, environment design, and digital minimalism for remote workers to prevent burnout.",
+      "category": "mindset",
+      "category_name": "Productivity & Focus",
+      "target_audience": "Remote workers, freelancers, and digital nomads",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search volume for 'deep work' tools",
+        "High engagement in productivity sub-niches"
+      ],
+      "flipkart_signals": [
+        "Increased demand for self-help imports",
+        "Growth in office-productivity category"
+      ],
+      "recommended_keywords": [
+        "deep work",
+        "digital minimalism",
+        "focus habits",
+        "remote work productivity",
+        "burnout prevention"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-13"
+    },
+    {
+      "id": "quantum-leap-investing-india-2026-12-13",
+      "title": "The SIP Wealth Engine",
+      "subtitle": "A Practical Roadmap to Financial Independence for the Modern Indian Professional",
+      "topic": "A localized guide to Systematic Investment Plans, tax-efficient mutual funds, and long-term compounding strategies tailored for the Indian market.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Young Indian professionals aged 22-35",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for Indian financial literacy books",
+        "Top trending search: 'SIP for beginners'"
+      ],
+      "flipkart_signals": [
+        "High sales volume in business/finance section",
+        "Consistent growth in personal investment books"
+      ],
+      "recommended_keywords": [
+        "SIP investing",
+        "Indian mutual funds",
+        "financial independence India",
+        "wealth creation",
+        "personal finance India"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-13"
+    },
+    {
+      "id": "zen-mandala-tracing-for-anxiety-relief-2026-12-13",
+      "title": "Zen Mandala Tracing",
+      "subtitle": "A Mindful Activity Book for Stress Reduction and Creative Calm",
+      "topic": "A series of complex, geometric mandala patterns designed for tracing and coloring to promote mindfulness and reduce daily stress.",
+      "category": "health",
+      "category_name": "Wellness & Activity",
+      "target_audience": "Adults seeking stress relief and mindfulness activities",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for 'mindful coloring'",
+        "Growth in 'art therapy' category"
+      ],
+      "flipkart_signals": [
+        "Strong performance in hobby/leisure books",
+        "High repeat purchase rate for activity books"
+      ],
+      "recommended_keywords": [
+        "mandala coloring",
+        "anxiety relief",
+        "mindfulness activity",
+        "art therapy",
+        "stress reduction"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-13"
+    },
+    {
+      "id": "ai-prompt-engineering-for-creative-writers-2026-12-13",
+      "title": "The AI Storyteller's Companion",
+      "subtitle": "Mastering Prompt Engineering to Unlock Infinite Creative Potential",
+      "topic": "A technical guide on how writers can use LLMs to brainstorm plots, develop characters, and overcome writer's block through structured prompting.",
+      "category": "tech",
+      "category_name": "Artificial Intelligence",
+      "target_audience": "Aspiring authors, bloggers, and content creators",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in 'AI for writers' searches",
+        "High interest in prompt engineering guides"
+      ],
+      "flipkart_signals": [
+        "Growing demand for tech-literacy books",
+        "Trend in 'creative writing' resources"
+      ],
+      "recommended_keywords": [
+        "AI writing",
+        "prompt engineering",
+        "creative writing guide",
+        "LLM for authors",
+        "content creation AI"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-13"
+    },
+    {
+      "id": "kid-explorer-dinosaur-fossil-discovery-2026-12-13",
+      "title": "Dinosaur Fossil Discovery",
+      "subtitle": "Step-by-Step Drawing and Fact-Finding Adventure for Young Paleontologists",
+      "topic": "An educational activity book that teaches kids how to draw different dinosaur skeletons and fossils while providing historical facts.",
+      "category": "kids",
+      "category_name": "Children's Activity",
+      "target_audience": "Kids aged 6-12 interested in science and art",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for 'STEM activity books'",
+        "Consistent 'dinosaur' interest in children's books"
+      ],
+      "flipkart_signals": [
+        "Top category: Children's educational books",
+        "Strong seasonal interest in science-based activities"
+      ],
+      "recommended_keywords": [
+        "dinosaur drawing",
+        "kids science activity",
+        "fossil discovery",
+        "paleontology for kids",
+        "educational art book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-13"
+    },
+    {
+      "id": "circadian-rhythm-biohacking-2026-12-13",
+      "title": "The Circadian Reset",
+      "subtitle": "Optimize Your Sleep, Energy, and Hormonal Health Through Natural Rhythms",
+      "topic": "A science-backed guide on how to align daily habits, light exposure, and meal timing with the body's internal clock for peak performance.",
+      "category": "health",
+      "category_name": "Wellness & Biohacking",
+      "target_audience": "Health-conscious adults and shift workers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising 'sleep optimization' searches",
+        "High interest in 'biohacking' trends"
+      ],
+      "flipkart_signals": [
+        "Growth in health and wellness category",
+        "High demand for lifestyle improvement guides"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm",
+        "sleep optimization",
+        "biohacking",
+        "hormonal health",
+        "energy management"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-13"
+    },
     {
       "id": "ai-assisted-career-pivot-2026-12-11",
       "title": "The AI Career Architect",
