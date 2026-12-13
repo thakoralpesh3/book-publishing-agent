@@ -1451,6 +1451,72 @@
         "flipkart_excel",
         "amazon_md"
       ]
+    },
+    {
+      "id": "pending_flipkart_micro-focus__deep_output__the_15-minute_blueprint_1797151276",
+      "queue_id": "pending_flipkart_micro-focus__deep_output__the_15-minute_blueprint_1797151276",
+      "slug": "micro-focus__deep_output__the_15-minute_blueprint",
+      "platform": "flipkart",
+      "title": "micro-focus__deep_output__the_15-minute_blueprint",
+      "status": "pending",
+      "error_reason": "Flipkart upload interrupted: catalog_input_not_found: Bulk listing file upload input was not found on page. Please ensure you have an active seller listing session. | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
+      "failure_reason": "Flipkart upload interrupted: catalog_input_not_found: Bulk listing file upload input was not found on page. Please ensure you have an active seller listing session. | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
+      "auth_required": true,
+      "failure_stage": "upload",
+      "created_at": "2026-12-13 14:11:16",
+      "last_attempt": "2026-12-13 14:11:16",
+      "last_attempt_at": "2026-12-13 14:11:16",
+      "retry_count": 1,
+      "attempts": 1,
+      "max_retries": 5,
+      "next_retry_at": 1797172876.3019924,
+      "artifacts": {
+        "interior_pdf": true,
+        "cover_pdf": true,
+        "cover_front_jpg": true,
+        "flipkart_excel": true,
+        "amazon_md": true
+      },
+      "saved_files": [
+        "interior_pdf",
+        "cover_pdf",
+        "cover_front_jpg",
+        "flipkart_excel",
+        "amazon_md"
+      ]
+    },
+    {
+      "id": "pending_kdp_micro-focus__deep_output__the_15-minute_blueprint_1797151345",
+      "queue_id": "pending_kdp_micro-focus__deep_output__the_15-minute_blueprint_1797151345",
+      "slug": "micro-focus__deep_output__the_15-minute_blueprint",
+      "platform": "kdp",
+      "title": "micro-focus__deep_output__the_15-minute_blueprint",
+      "status": "pending",
+      "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "auth_required": true,
+      "failure_stage": "upload",
+      "created_at": "2026-12-13 14:12:25",
+      "last_attempt": "2026-12-13 14:12:25",
+      "last_attempt_at": "2026-12-13 14:12:25",
+      "retry_count": 1,
+      "attempts": 1,
+      "max_retries": 5,
+      "next_retry_at": 1797172945.7645233,
+      "artifacts": {
+        "interior_pdf": true,
+        "cover_pdf": true,
+        "cover_front_jpg": true,
+        "flipkart_excel": true,
+        "amazon_md": true
+      },
+      "saved_files": [
+        "interior_pdf",
+        "cover_pdf",
+        "cover_front_jpg",
+        "flipkart_excel",
+        "amazon_md"
+      ]
     }
   ]
 }
