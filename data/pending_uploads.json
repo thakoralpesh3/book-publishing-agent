@@ -1517,6 +1517,72 @@
         "flipkart_excel",
         "amazon_md"
       ]
+    },
+    {
+      "id": "pending_flipkart_the_skyward_harvest_1797245932",
+      "queue_id": "pending_flipkart_the_skyward_harvest_1797245932",
+      "slug": "the_skyward_harvest",
+      "platform": "flipkart",
+      "title": "the_skyward_harvest",
+      "status": "pending",
+      "error_reason": "Flipkart upload interrupted: catalog_input_not_found: Bulk listing file upload input was not found on page. Please ensure you have an active seller listing session. | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
+      "failure_reason": "Flipkart upload interrupted: catalog_input_not_found: Bulk listing file upload input was not found on page. Please ensure you have an active seller listing session. | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
+      "auth_required": true,
+      "failure_stage": "upload",
+      "created_at": "2026-12-14 16:28:52",
+      "last_attempt": "2026-12-14 16:28:52",
+      "last_attempt_at": "2026-12-14 16:28:52",
+      "retry_count": 1,
+      "attempts": 1,
+      "max_retries": 5,
+      "next_retry_at": 1797267532.3548615,
+      "artifacts": {
+        "interior_pdf": true,
+        "cover_pdf": true,
+        "cover_front_jpg": true,
+        "flipkart_excel": true,
+        "amazon_md": true
+      },
+      "saved_files": [
+        "interior_pdf",
+        "cover_pdf",
+        "cover_front_jpg",
+        "flipkart_excel",
+        "amazon_md"
+      ]
+    },
+    {
+      "id": "pending_kdp_the_skyward_harvest_1797245960",
+      "queue_id": "pending_kdp_the_skyward_harvest_1797245960",
+      "slug": "the_skyward_harvest",
+      "platform": "kdp",
+      "title": "the_skyward_harvest",
+      "status": "pending",
+      "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "auth_required": true,
+      "failure_stage": "upload",
+      "created_at": "2026-12-14 16:29:20",
+      "last_attempt": "2026-12-14 16:29:20",
+      "last_attempt_at": "2026-12-14 16:29:20",
+      "retry_count": 1,
+      "attempts": 1,
+      "max_retries": 5,
+      "next_retry_at": 1797267560.9039183,
+      "artifacts": {
+        "interior_pdf": true,
+        "cover_pdf": true,
+        "cover_front_jpg": true,
+        "flipkart_excel": true,
+        "amazon_md": true
+      },
+      "saved_files": [
+        "interior_pdf",
+        "cover_pdf",
+        "cover_front_jpg",
+        "flipkart_excel",
+        "amazon_md"
+      ]
     }
   ]
 }
