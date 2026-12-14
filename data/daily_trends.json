@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-13 08:36:11 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-13 08:36)",
-  "total_trends": 85,
+  "last_updated": "2026-12-14 10:57:23 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-14 10:57)",
+  "total_trends": 91,
   "trends": [
+    {
+      "id": "urban-balcony-permaculture-2026-12-14",
+      "title": "The Concrete Jungle Harvest",
+      "subtitle": "A Step-by-Step Guide to Growing Organic Produce in Small Apartment Spaces",
+      "topic": "Urban gardening techniques specifically for balconies, focusing on vertical hydroponics and container composting for city dwellers.",
+      "category": "health",
+      "category_name": "Sustainable Living & Gardening",
+      "target_audience": "Urban professionals and apartment dwellers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search volume for small-space gardening",
+        "High engagement in sustainable living forums"
+      ],
+      "flipkart_signals": [
+        "Increased demand for organic seeds and gardening kits",
+        "Growth in balcony decor category"
+      ],
+      "recommended_keywords": [
+        "urban gardening",
+        "balcony farming",
+        "apartment gardening",
+        "organic food",
+        "small space living"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-14"
+    },
+    {
+      "id": "neuro-inclusive-study-hacks-2026-12-14",
+      "title": "The ADHD Student's Edge",
+      "subtitle": "Customized Learning Strategies for Focus, Retention, and Exam Success",
+      "topic": "Evidence-based study methods designed for neurodivergent brains, focusing on sensory-friendly environments and non-linear note-taking.",
+      "category": "mindset",
+      "category_name": "Education & Self-Help",
+      "target_audience": "Neurodivergent students and young adults",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for neurodiversity-focused self-help",
+        "Strong reviews on study-aid books"
+      ],
+      "flipkart_signals": [
+        "Rising interest in competitive exam preparation books",
+        "Growth in inclusive education resources"
+      ],
+      "recommended_keywords": [
+        "ADHD study tips",
+        "neurodivergent learning",
+        "exam success",
+        "focus strategies",
+        "study hacks"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-14"
+    },
+    {
+      "id": "mythical-creatures-tracing-2026-12-14",
+      "title": "Dragons & Mythical Beasts: Tracing and Drawing Book",
+      "subtitle": "A Magical Step-by-Step Activity Guide for Young Artists",
+      "topic": "A tracing-based drawing book focused on fantasy creatures like dragons, griffins, and phoenixes for children aged 6-12.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Children aged 6-12 interested in fantasy art",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for 'how to draw dragons'",
+        "Consistent sales in fantasy-themed kids books"
+      ],
+      "flipkart_signals": [
+        "Popularity of art and craft activity books for kids",
+        "High demand for fantasy-themed stationery"
+      ],
+      "recommended_keywords": [
+        "how to draw dragons",
+        "kids drawing book",
+        "mythical creatures",
+        "tracing for kids",
+        "fantasy art"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-14"
+    },
+    {
+      "id": "passive-income-dividend-india-2026-12-14",
+      "title": "The Dividend Blueprint",
+      "subtitle": "Building a Sustainable Passive Income Stream in the Indian Stock Market",
+      "topic": "A practical guide to identifying high-dividend yield stocks and REITs within the Indian market context.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Indian retail investors and young professionals",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High interest in Indian stock market investing",
+        "Growth in financial literacy content"
+      ],
+      "flipkart_signals": [
+        "Strong sales in finance and investment books",
+        "Trending interest in wealth management tools"
+      ],
+      "recommended_keywords": [
+        "dividend investing",
+        "passive income india",
+        "stock market guide",
+        "financial freedom",
+        "investing for beginners"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-14"
+    },
+    {
+      "id": "ai-prompt-engineering-creative-2026-12-14",
+      "title": "The Creative AI Prompt Master",
+      "subtitle": "Advanced Techniques for Generating Stunning Visuals and Copy",
+      "topic": "A technical yet accessible guide on crafting high-quality prompts for Midjourney, DALL-E 3, and LLMs for creative professionals.",
+      "category": "tech",
+      "category_name": "Technology & AI",
+      "target_audience": "Graphic designers, marketers, and content creators",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Explosive growth in AI-related technical books",
+        "High demand for practical AI guides"
+      ],
+      "flipkart_signals": [
+        "Rising interest in digital marketing tools",
+        "Growth in tech-skill development books"
+      ],
+      "recommended_keywords": [
+        "AI prompting",
+        "Midjourney guide",
+        "generative AI",
+        "creative AI",
+        "prompt engineering"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-14"
+    },
+    {
+      "id": "circadian-rhythm-biohacking-2026-12-14",
+      "title": "The Sleep Architecture Protocol",
+      "subtitle": "Reset Your Circadian Rhythm for Peak Energy and Cognitive Function",
+      "topic": "A science-backed guide to optimizing sleep quality through light exposure, temperature control, and evening routines.",
+      "category": "health",
+      "category_name": "Wellness & Biohacking",
+      "target_audience": "High-performance professionals and health enthusiasts",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search for 'sleep optimization'",
+        "Strong growth in biohacking niche"
+      ],
+      "flipkart_signals": [
+        "Increased sales in wellness and health trackers",
+        "Demand for holistic health literature"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm",
+        "sleep better",
+        "biohacking",
+        "energy optimization",
+        "wellness guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-14"
+    },
     {
       "id": "micro-habit-architecture-for-digital-nomads-2026-12-13",
       "title": "The Micro-Habit Architecture",
