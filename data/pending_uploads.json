@@ -1616,6 +1616,39 @@
         "flipkart_excel",
         "amazon_md"
       ]
+    },
+    {
+      "id": "pending_kdp_the_concrete_harvest_2_1797618110",
+      "queue_id": "pending_kdp_the_concrete_harvest_2_1797618110",
+      "slug": "the_concrete_harvest_2",
+      "platform": "kdp",
+      "title": "the_concrete_harvest_2",
+      "status": "pending",
+      "error_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "failure_reason": "Amazon KDP upload interrupted: login_required: Amazon KDP password/OTP verification is required for title setup. Please run 'python3 uploader/login_seller_portals.py kdp' to authenticate.",
+      "auth_required": true,
+      "failure_stage": "upload",
+      "created_at": "2026-12-18 23:51:50",
+      "last_attempt": "2026-12-18 23:51:50",
+      "last_attempt_at": "2026-12-18 23:51:50",
+      "retry_count": 1,
+      "attempts": 1,
+      "max_retries": 5,
+      "next_retry_at": 1797639710.188968,
+      "artifacts": {
+        "interior_pdf": true,
+        "cover_pdf": true,
+        "cover_front_jpg": true,
+        "flipkart_excel": true,
+        "amazon_md": true
+      },
+      "saved_files": [
+        "interior_pdf",
+        "cover_pdf",
+        "cover_front_jpg",
+        "flipkart_excel",
+        "amazon_md"
+      ]
     }
   ]
 }
