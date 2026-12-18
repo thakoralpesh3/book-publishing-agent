@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-14 10:57:23 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-14 10:57)",
-  "total_trends": 91,
+  "last_updated": "2026-12-18 18:16:05 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-18 18:16)",
+  "total_trends": 97,
   "trends": [
+    {
+      "id": "urban-rooftop-gardening-for-small-spaces-2026-12-18",
+      "title": "The Concrete Jungle Harvest",
+      "subtitle": "A Step-by-Step Guide to Growing Organic Vegetables in Tiny Apartments",
+      "topic": "Practical guide on hydroponics, vertical gardening, and container planting for urban dwellers with limited balcony space.",
+      "category": "health",
+      "category_name": "Home & Garden",
+      "target_audience": "Urban professionals and apartment dwellers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search volume for indoor gardening",
+        "High conversion on DIY home kits"
+      ],
+      "flipkart_signals": [
+        "Increase in gardening tool sales",
+        "High interest in sustainable living books"
+      ],
+      "recommended_keywords": [
+        "urban gardening",
+        "apartment farming",
+        "balcony vegetables",
+        "hydroponics for beginners",
+        "small space gardening"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-18"
+    },
+    {
+      "id": "kids-mythical-creatures-drawing-adventure-2026-12-18",
+      "title": "Legendary Beasts: Draw Your Own Mythical World",
+      "subtitle": "An Epic Step-by-Step Drawing Adventure for Young Artists",
+      "topic": "Guided drawing book focusing on dragons, griffins, phoenixes, and other folklore creatures with traceable grids.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Kids aged 7-12 interested in fantasy art",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for fantasy-themed activity books",
+        "Consistent sales in 'how-to-draw' sub-niche"
+      ],
+      "flipkart_signals": [
+        "Trending in children's hobby books",
+        "High gift-purchase volume"
+      ],
+      "recommended_keywords": [
+        "how to draw dragons",
+        "mythical creatures for kids",
+        "fantasy drawing book",
+        "art activity book",
+        "drawing guide for children"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-18"
+    },
+    {
+      "id": "the-digital-nomad-wealth-strategy-2026-12-18",
+      "title": "Borderless Wealth",
+      "subtitle": "Mastering Global Tax Optimization and Passive Income for Remote Workers",
+      "topic": "Financial strategies for location-independent workers, focusing on multi-currency management and tax-efficient investing.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Remote workers, freelancers, and digital nomads",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Growth in 'digital nomad' search queries",
+        "High engagement with finance-for-freelancers content"
+      ],
+      "flipkart_signals": [
+        "Rising interest in global investment strategies",
+        "Increased search for remote work lifestyle guides"
+      ],
+      "recommended_keywords": [
+        "digital nomad finance",
+        "location independent wealth",
+        "global tax planning",
+        "passive income remote work",
+        "freelancer money guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-18"
+    },
+    {
+      "id": "neuro-inclusive-productivity-hacks-2026-12-18",
+      "title": "The ADHD-Friendly Workflow",
+      "subtitle": "Custom Systems for Focus, Executive Function, and Sustainable Energy",
+      "topic": "Productivity frameworks specifically designed for neurodivergent brains, avoiding traditional rigid time-blocking.",
+      "category": "mindset",
+      "category_name": "Self-Help & Productivity",
+      "target_audience": "Neurodivergent professionals and students",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for neurodiversity-focused self-help",
+        "Strong reviews for productivity books"
+      ],
+      "flipkart_signals": [
+        "Growing category for mental wellness and focus",
+        "High search volume for ADHD-related resources"
+      ],
+      "recommended_keywords": [
+        "ADHD productivity",
+        "neurodivergent focus",
+        "executive function hacks",
+        "work systems for ADHD",
+        "mental wellness guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-18"
+    },
+    {
+      "id": "ai-assisted-creative-writing-masterclass-2026-12-18",
+      "title": "The Hybrid Author",
+      "subtitle": "Using AI as Your Co-Pilot to Overcome Writer's Block and Scale Storytelling",
+      "topic": "Ethical and practical use of LLMs to brainstorm plots, develop characters, and edit drafts without losing human voice.",
+      "category": "tech",
+      "category_name": "Technology & Writing",
+      "target_audience": "Aspiring novelists and content creators",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in 'AI for writers' books",
+        "High interest in creative writing tools"
+      ],
+      "flipkart_signals": [
+        "Trending in tech-education and skill-building",
+        "High pre-order interest"
+      ],
+      "recommended_keywords": [
+        "AI writing assistant",
+        "creative writing with AI",
+        "overcome writers block",
+        "novel writing guide",
+        "AI storytelling tools"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-18"
+    },
+    {
+      "id": "circadian-rhythm-biohacking-for-sleep-2026-12-18",
+      "title": "The Sleep Reset Protocol",
+      "subtitle": "Aligning Your Circadian Rhythm for Deep Recovery and Peak Performance",
+      "topic": "Science-backed methods to optimize light exposure, temperature, and nutrition to improve sleep quality.",
+      "category": "health",
+      "category_name": "Wellness & Health",
+      "target_audience": "High-performers and sleep-deprived professionals",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Consistent growth in sleep-tech and wellness books",
+        "High search volume for 'sleep optimization'"
+      ],
+      "flipkart_signals": [
+        "Trending in health and lifestyle categories",
+        "Strong sales for wellness guides"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm guide",
+        "sleep optimization",
+        "deep sleep hacks",
+        "biohacking sleep",
+        "wellness and recovery"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-18"
+    },
     {
       "id": "urban-balcony-permaculture-2026-12-14",
       "title": "The Concrete Jungle Harvest",
