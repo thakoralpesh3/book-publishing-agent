@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-18 18:16:05 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-18 18:16)",
-  "total_trends": 97,
+  "last_updated": "2026-12-21 13:43:39 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-21 13:43)",
+  "total_trends": 103,
   "trends": [
+    {
+      "id": "urban-rooftop-hydroponics-guide-2026-12-21",
+      "title": "The Concrete Oasis",
+      "subtitle": "A Step-by-Step Guide to Building High-Yield Hydroponic Gardens in Small Indian Apartments",
+      "topic": "Practical guide on setting up vertical hydroponic systems for urban dwellers in India to grow vegetables in limited space.",
+      "category": "health",
+      "category_name": "Sustainable Living & Gardening",
+      "target_audience": "Urban professionals and apartment dwellers in metropolitan India",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search volume for urban gardening",
+        "High demand for sustainable living books"
+      ],
+      "flipkart_signals": [
+        "Growth in home-improvement categories",
+        "Increased interest in DIY kits"
+      ],
+      "recommended_keywords": [
+        "hydroponics india",
+        "urban gardening",
+        "apartment farming",
+        "sustainable living",
+        "vertical garden"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-21"
+    },
+    {
+      "id": "kids-mythical-creatures-tracing-2026-12-21",
+      "title": "Legendary Creatures Tracing & Coloring",
+      "subtitle": "Discover Dragons, Phoenixes, and Griffins with Easy Step-by-Step Drawing Lessons",
+      "topic": "An activity book focused on tracing and drawing mythical creatures to improve fine motor skills in children aged 6-10.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Children aged 6-10 and parents looking for screen-free engagement",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High conversion for 'how to draw' books",
+        "Seasonal spike in activity book sales"
+      ],
+      "flipkart_signals": [
+        "Strong demand for educational toys and books",
+        "High repeat purchase rate for activity books"
+      ],
+      "recommended_keywords": [
+        "drawing for kids",
+        "mythical creatures book",
+        "tracing book for kids",
+        "art activity book",
+        "creative kids"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-21"
+    },
+    {
+      "id": "ai-personal-finance-manager-2026-12-21",
+      "title": "The AI-Driven Wealth Ledger",
+      "subtitle": "Automating Your Savings, SIPs, and Tax Planning Using Modern AI Tools",
+      "topic": "A guide on leveraging free and low-cost AI tools to manage personal finances, optimize SIP portfolios, and track expenses.",
+      "category": "wealth",
+      "category_name": "Personal Finance & Tech",
+      "target_audience": "Young working professionals in India (Age 22-35)",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising interest in AI-assisted productivity",
+        "High demand for Indian-centric finance books"
+      ],
+      "flipkart_signals": [
+        "Increased search for investment guides",
+        "Growing interest in fintech literacy"
+      ],
+      "recommended_keywords": [
+        "personal finance india",
+        "AI for money management",
+        "SIP investment guide",
+        "financial freedom",
+        "wealth building"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-21"
+    },
+    {
+      "id": "circadian-rhythm-work-life-2026-12-21",
+      "title": "The Circadian Advantage",
+      "subtitle": "Aligning Your Work Schedule with Your Biological Clock for Peak Performance",
+      "topic": "A wellness book explaining how to optimize work hours and sleep cycles based on individual chronotypes to prevent burnout.",
+      "category": "mindset",
+      "category_name": "Wellness & Productivity",
+      "target_audience": "Remote workers, freelancers, and corporate employees",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for burnout prevention",
+        "Popularity of wellness and biohacking"
+      ],
+      "flipkart_signals": [
+        "Growth in self-help and wellness category",
+        "High engagement with productivity content"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm",
+        "work-life balance",
+        "productivity hacks",
+        "sleep optimization",
+        "burnout recovery"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-21"
+    },
+    {
+      "id": "prompt-engineering-for-creatives-2026-12-21",
+      "title": "The Creative Prompt Architect",
+      "subtitle": "Mastering Generative AI for Graphic Design, Copywriting, and Content Creation",
+      "topic": "A technical yet accessible guide for creative professionals to master prompt engineering for professional-grade AI output.",
+      "category": "tech",
+      "category_name": "AI & Professional Skills",
+      "target_audience": "Graphic designers, marketers, and content creators",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Exponential growth in AI-related book searches",
+        "High demand for 'how-to' technical guides"
+      ],
+      "flipkart_signals": [
+        "High interest in skill development books",
+        "Trending tech-career literature"
+      ],
+      "recommended_keywords": [
+        "prompt engineering",
+        "generative AI guide",
+        "creative AI tools",
+        "AI for designers",
+        "digital marketing skills"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-21"
+    },
+    {
+      "id": "kids-mandala-geometry-2026-12-21",
+      "title": "Geometric Mandalas for Young Minds",
+      "subtitle": "A Pattern-Based Drawing and Coloring Journey for Focus and Calm",
+      "topic": "A creative activity book that teaches children the basics of geometry through the creation of intricate, symmetrical mandalas.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Children aged 8-12 interested in art and patterns",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Steady demand for mindfulness activities for kids",
+        "High interest in geometry-based art"
+      ],
+      "flipkart_signals": [
+        "Popularity of educational art supplies and books",
+        "High search for 'drawing for concentration'"
+      ],
+      "recommended_keywords": [
+        "mandala for kids",
+        "geometric drawing",
+        "kids mindfulness",
+        "pattern art",
+        "creative geometry"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-21"
+    },
     {
       "id": "urban-rooftop-gardening-for-small-spaces-2026-12-18",
       "title": "The Concrete Jungle Harvest",
