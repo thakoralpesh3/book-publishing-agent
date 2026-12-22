@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-21 13:43:39 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-21 13:43)",
-  "total_trends": 103,
+  "last_updated": "2026-12-22 13:21:14 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-22 13:21)",
+  "total_trends": 109,
   "trends": [
+    {
+      "id": "vedic-math-for-digital-natives-2026-12-22",
+      "title": "Vedic Math for Digital Natives",
+      "subtitle": "Master Lightning-Fast Mental Calculation for Competitive Exams",
+      "topic": "A guide to ancient Indian Vedic mathematics techniques adapted for modern students preparing for competitive exams like CAT, GMAT, and JEE.",
+      "category": "mindset",
+      "category_name": "Education & Self-Improvement",
+      "target_audience": "Students aged 14-25 and competitive exam aspirants",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for mental math",
+        "Rising interest in non-traditional learning"
+      ],
+      "flipkart_signals": [
+        "Top search in competitive exam prep",
+        "High conversion for study guides"
+      ],
+      "recommended_keywords": [
+        "vedic math",
+        "mental calculation",
+        "competitive exams",
+        "speed math",
+        "math shortcuts"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-22"
+    },
+    {
+      "id": "the-no-code-entrepreneur-india-2026-12-22",
+      "title": "The No-Code Entrepreneur India",
+      "subtitle": "Building Profitable Digital Businesses Without Writing a Single Line of Code",
+      "topic": "A practical manual on using tools like Bubble, Webflow, and Airtable to launch startups specifically for the Indian market landscape.",
+      "category": "tech",
+      "category_name": "Business & Technology",
+      "target_audience": "Aspiring Indian entrepreneurs and side-hustlers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Trending startup literature",
+        "High interest in automation"
+      ],
+      "flipkart_signals": [
+        "High demand for business books",
+        "Growing interest in digital entrepreneurship"
+      ],
+      "recommended_keywords": [
+        "no-code",
+        "startup india",
+        "digital business",
+        "automation",
+        "side hustle"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-22"
+    },
+    {
+      "id": "zen-mandala-coloring-for-anxiety-relief-2026-12-22",
+      "title": "Zen Mandala Coloring for Anxiety Relief",
+      "subtitle": "100 Intricate Patterns to Find Calm in a Chaotic World",
+      "topic": "A high-quality activity book featuring complex geometric mandala patterns designed for stress reduction and mindfulness.",
+      "category": "health",
+      "category_name": "Wellness & Mindfulness",
+      "target_audience": "Adults seeking stress relief and mindfulness activities",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Consistent bestseller category",
+        "High repeat purchase rate"
+      ],
+      "flipkart_signals": [
+        "Trending in lifestyle and hobby",
+        "High gift-item conversion"
+      ],
+      "recommended_keywords": [
+        "mandala coloring",
+        "stress relief",
+        "mindfulness",
+        "adult coloring book",
+        "anxiety relief"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-22"
+    },
+    {
+      "id": "the-passive-income-sip-strategy-2026-12-22",
+      "title": "The Passive Income SIP Strategy",
+      "subtitle": "Building Long-Term Wealth Through Systematic Investment Plans in India",
+      "topic": "A financial guide explaining the power of compounding, SIPs, and index fund investing tailored for the Indian middle-class investor.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Young professionals and first-time investors in India",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Top-tier finance category",
+        "High search for wealth building"
+      ],
+      "flipkart_signals": [
+        "High demand for investment books",
+        "Strong interest in financial literacy"
+      ],
+      "recommended_keywords": [
+        "SIP",
+        "mutual funds",
+        "passive income",
+        "financial freedom",
+        "investing India"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-22"
+    },
+    {
+      "id": "dino-adventure-trace-and-color-2026-12-22",
+      "title": "Dino Adventure Trace and Color",
+      "subtitle": "A Prehistoric Drawing Journey for Little Explorers",
+      "topic": "A step-by-step drawing activity book for children aged 4-8, focusing on various dinosaur species with tracing pages.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Children aged 4-8 and parents",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search for kids drawing",
+        "Evergreen dinosaur niche"
+      ],
+      "flipkart_signals": [
+        "Popular in children's books",
+        "High volume in school-age category"
+      ],
+      "recommended_keywords": [
+        "dinosaur drawing",
+        "kids activity book",
+        "tracing book",
+        "learn to draw",
+        "prehistoric animals"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-22"
+    },
+    {
+      "id": "the-sleep-optimization-protocol-2026-12-22",
+      "title": "The Sleep Optimization Protocol",
+      "subtitle": "Science-Backed Methods to Master Your Circadian Rhythm and Boost Energy",
+      "topic": "A comprehensive guide to improving sleep quality through environmental design, nutrition, and habit stacking for high-performers.",
+      "category": "health",
+      "category_name": "Health & Biohacking",
+      "target_audience": "High-performing professionals and health enthusiasts",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising interest in biohacking",
+        "High search for sleep improvement"
+      ],
+      "flipkart_signals": [
+        "Trending in wellness",
+        "High interest in self-care"
+      ],
+      "recommended_keywords": [
+        "sleep optimization",
+        "circadian rhythm",
+        "biohacking",
+        "deep sleep",
+        "energy management"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-22"
+    },
     {
       "id": "urban-rooftop-hydroponics-guide-2026-12-21",
       "title": "The Concrete Oasis",
