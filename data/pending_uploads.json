@@ -303,7 +303,7 @@
       "slug": "kids_drawing_book__step-by-step_cute_animals__dood",
       "platform": "flipkart",
       "title": "kids_drawing_book__step-by-step_cute_animals__dood",
-      "status": "in_progress",
+      "status": "pending",
       "error_reason": "Flipkart upload interrupted: catalog_input_not_found: Bulk listing file upload input was not found on page. Please ensure you have an active seller listing session. | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
       "failure_reason": "Flipkart upload interrupted: catalog_input_not_found: Bulk listing file upload input was not found on page. Please ensure you have an active seller listing session. | API fallback: api_credentials_missing: Flipkart Seller API credentials (FLIPKART_APP_ID, FLIPKART_APP_SECRET) are not configured in .env.",
       "failure_stage": null,
@@ -313,7 +313,7 @@
       "retry_count": 94,
       "attempts": 94,
       "max_retries": 5,
-      "next_retry_at": 1798059393.7886944,
+      "next_retry_at": 1798040868.2816756,
       "artifacts": {
         "interior_pdf": true,
         "cover_pdf": true,
