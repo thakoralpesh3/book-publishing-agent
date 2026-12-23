@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-22 13:21:14 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-22 13:21)",
-  "total_trends": 109,
+  "last_updated": "2026-12-23 15:28:38 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-23 15:28)",
+  "total_trends": 115,
   "trends": [
+    {
+      "id": "space-drawing-book-rockets-rovers-2026-12-23",
+      "title": "How to Draw Space Vehicles & Planets: Easy Step-by-Step Outer Space Activity Book for Kids",
+      "subtitle": "Learn to Draw Rockets, Rovers, Astronauts, and Galaxies in 5 Simple Steps",
+      "topic": "Step-by-step space vehicle and astronomy drawing guide designed for children aged 6-12 with practice grids and fun space facts.",
+      "category": "kids",
+      "category_name": "Kids Activity & Drawing Books",
+      "target_audience": "Children aged 6-12, parents, art teachers, and STEM-focused homeschoolers",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search velocity for 'space activity book for kids 8-12'",
+        "Surge in STEM-integrated drawing books on Movers & Shakers"
+      ],
+      "flipkart_signals": [
+        "Top-performing kid's creative art categories in India",
+        "Increased festive season search for educational gifts"
+      ],
+      "recommended_keywords": [
+        "how to draw space",
+        "kids rocket drawing book",
+        "outer space activity book",
+        "step by step space art",
+        "drawing books for boys and girls"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-23"
+    },
+    {
+      "id": "sip-and-index-funds-millennial-guide-2026-12-23",
+      "title": "The Indian Millennial's Guide to Wealth Building",
+      "subtitle": "How to Master SIPs, Index Funds, and Tax-Saving Strategies to Retire Early",
+      "topic": "Practical financial roadmap tailored for Indian salaried professionals covering mutual fund SIPs, direct equity, asset allocation, and FIRE principles.",
+      "category": "wealth",
+      "category_name": "Personal Finance & Investing",
+      "target_audience": "Young professionals, IT employees, and mid-career earners aged 22-38 seeking financial independence",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Flipkart Hot Seller",
+      "amazon_signals": [
+        "Consistent high rank in Indian Personal Finance category",
+        "Growing search traffic for 'SIP investment strategies 2026'"
+      ],
+      "flipkart_signals": [
+        "Ranked #1 trending topic in non-fiction business & finance",
+        "Strong demand for regional personal finance guidebooks"
+      ],
+      "recommended_keywords": [
+        "SIP wealth creation book",
+        "indian personal finance",
+        "how to invest in index funds",
+        "early retirement india",
+        "mutual fund guide for beginners"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-23"
+    },
+    {
+      "id": "agentic-ai-workflows-practical-guide-2026-12-23",
+      "title": "The Agentic AI Workflow Handbook",
+      "subtitle": "Designing Autonomous AI Assistants and Multi-Step Prompt Systems for Daily Productivity",
+      "topic": "Hands-on guide to building autonomous AI workflows, chaining prompts, and setting up custom daily automation agents without complex coding.",
+      "category": "tech",
+      "category_name": "AI & Technology",
+      "target_audience": "Knowledge workers, tech enthusiasts, product managers, and freelancers looking to automate routine work",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 7,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rapid spike in searches for 'AI agent building books'",
+        "High Kindle Unlimited borrow rates for tech automation tutorials"
+      ],
+      "flipkart_signals": [
+        "Growing interest in computer science and AI trend titles",
+        "High conversion rates on productivity tech books"
+      ],
+      "recommended_keywords": [
+        "agentic AI workflow",
+        "AI prompt engineering guide",
+        "automate work with AI",
+        "building custom AI agents",
+        "tech productivity 2026"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-23"
+    },
+    {
+      "id": "circadian-sleep-reset-longevity-2026-12-23",
+      "title": "The Circadian Sleep Reset",
+      "subtitle": "Science-Backed Protocols to Reclaim Deep Sleep, Balance Hormones, and Supercharge Daily Energy",
+      "topic": "Actionable health guide analyzing light exposure, thermal regulation, nutrition timing, and sleep hygiene to optimize deep sleep recovery.",
+      "category": "health",
+      "category_name": "Health, Sleep & Biohacking",
+      "target_audience": "Biohackers, night owls, stressed corporate workers, and fitness enthusiasts dealing with insomnia or fatigue",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 6,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in longevity and biohacking book sales globally",
+        "Strong demand for science-backed sleep optimization guides"
+      ],
+      "flipkart_signals": [
+        "Health & fitness self-help books seeing strong Q4 sales",
+        "Increasing search for natural health wellness guides"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm sleep book",
+        "how to get deep sleep",
+        "biohacking sleep optimization",
+        "insomnia relief guide",
+        "daily energy reset"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-23"
+    },
+    {
+      "id": "executive-presence-assertive-communication-2026-12-23",
+      "title": "Speak with Authority in the Hybrid Workplace",
+      "subtitle": "Mastering Executive Presence, Assertive Communication, and High-Stakes Virtual Negotiations",
+      "topic": "Practical communication manual covering vocal tone, body language on camera, concise email delivery, and diplomatic assertiveness for professionals.",
+      "category": "mindset",
+      "category_name": "Career & Communication Skills",
+      "target_audience": "Mid-level managers, remote workers, team leads, and aspiring executives wanting rapid career progression",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 7,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Hot New Release",
+      "amazon_signals": [
+        "Increased demand for business communication and leadership books",
+        "High search frequency for 'executive presence remote work'"
+      ],
+      "flipkart_signals": [
+        "Top-rated corporate self-development category entry",
+        "High demand among university graduates and young managers"
+      ],
+      "recommended_keywords": [
+        "executive presence remote work",
+        "assertive communication skills",
+        "business negotiation strategies",
+        "how to speak with confidence",
+        "career leadership book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-23"
+    },
+    {
+      "id": "botanical-mandalas-adult-coloring-2026-12-23",
+      "title": "Mindful Botanical Mandalas",
+      "subtitle": "An Adult Line-Art Coloring Book for Stress Relief, Anxiety Reduction, and Creative Mindfulness",
+      "topic": "Intricate floral and mandala line drawings created specifically for relaxation, anxiety relief, and artistic expression for adults and teens.",
+      "category": "mindset",
+      "category_name": "Mindfulness & Adult Activity",
+      "target_audience": "Adults seeking screen-free relaxation, stress relief, art therapy enthusiasts, and gift shoppers",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Adult coloring books remain top revenue generators in paperback",
+        "High search volume for 'botanical mandala coloring book'"
+      ],
+      "flipkart_signals": [
+        "Steady growth in art therapy and gift book purchases",
+        "Popular choice in home wellness & hobby categories"
+      ],
+      "recommended_keywords": [
+        "adult coloring book stress relief",
+        "botanical mandala designs",
+        "anxiety relief coloring",
+        "mindful pattern drawing book",
+        "art therapy coloring for adults"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-23"
+    },
     {
       "id": "vedic-math-for-digital-natives-2026-12-22",
       "title": "Vedic Math for Digital Natives",
