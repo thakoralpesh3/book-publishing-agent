@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-23 15:28:38 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-23 15:28)",
-  "total_trends": 115,
+  "last_updated": "2026-12-24 15:23:47 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-24 15:23)",
+  "total_trends": 121,
   "trends": [
+    {
+      "id": "solar-system-exploration-for-little-explorers-2026-12-24",
+      "title": "Solar System Exploration for Little Explorers",
+      "subtitle": "A Step-by-Step Drawing and Fact-Finding Adventure for Kids",
+      "topic": "Educational drawing book teaching children how to draw planets, moons, and rockets with fun space facts.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Children aged 6-10",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for space-themed activity books",
+        "Rising interest in STEM-based art"
+      ],
+      "flipkart_signals": [
+        "Steady demand for educational drawing kits",
+        "High conversion for illustrated kids' non-fiction"
+      ],
+      "recommended_keywords": [
+        "space drawing for kids",
+        "how to draw planets",
+        "solar system activity book",
+        "stem art for children",
+        "kids space guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-24"
+    },
+    {
+      "id": "the-bharat-dividend-investor-2026-12-24",
+      "title": "The Bharat Dividend Investor",
+      "subtitle": "Building Long-Term Wealth Through Indian Blue-Chip Stocks",
+      "topic": "A guide to understanding dividend yield investing, taxation, and portfolio construction specifically for the Indian stock market context.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Young Indian professionals and retirees",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in interest for passive income strategies",
+        "High engagement with Indian stock market books"
+      ],
+      "flipkart_signals": [
+        "Top-selling category in business and finance",
+        "Strong demand for localized investment advice"
+      ],
+      "recommended_keywords": [
+        "dividend investing india",
+        "passive income india",
+        "stock market wealth building",
+        "nifty dividend stocks",
+        "indian personal finance"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-24"
+    },
+    {
+      "id": "circadian-rhythm-biohacking-2026-12-24",
+      "title": "Circadian Rhythm Biohacking",
+      "subtitle": "Optimizing Sleep, Energy, and Metabolism for the Modern Professional",
+      "topic": "Practical techniques to align daily habits with natural biological clocks to improve sleep quality and cognitive performance.",
+      "category": "health",
+      "category_name": "Wellness & Biohacking",
+      "target_audience": "High-performing professionals and night-shift workers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Increased search for sleep optimization",
+        "Growing niche for biohacking in health"
+      ],
+      "flipkart_signals": [
+        "High interest in wellness and self-help books",
+        "Rising demand for productivity-focused health guides"
+      ],
+      "recommended_keywords": [
+        "circadian rhythm hacks",
+        "sleep optimization guide",
+        "improve energy levels",
+        "biohacking for beginners",
+        "metabolic health tips"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-24"
+    },
+    {
+      "id": "the-empathy-advantage-in-negotiation-2026-12-24",
+      "title": "The Empathy Advantage in Negotiation",
+      "subtitle": "Mastering High-Stakes Communication in the AI Era",
+      "topic": "A communication guide focusing on emotional intelligence and human-centric negotiation tactics that AI cannot replicate.",
+      "category": "mindset",
+      "category_name": "Career & Communication",
+      "target_audience": "Corporate managers and entrepreneurs",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for soft skills training",
+        "Interest in human-centric leadership"
+      ],
+      "flipkart_signals": [
+        "Strong sales in management and communication books",
+        "Popularity of career development guides"
+      ],
+      "recommended_keywords": [
+        "negotiation skills",
+        "emotional intelligence at work",
+        "high stakes communication",
+        "leadership soft skills",
+        "human centric negotiation"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-24"
+    },
+    {
+      "id": "zen-mandala-doodles-for-mindfulness-2026-12-24",
+      "title": "Zen Mandala Doodles for Mindfulness",
+      "subtitle": "A Creative Guide to Drawing Patterns for Stress Relief",
+      "topic": "A step-by-step drawing workbook teaching readers how to create intricate mandala patterns for therapeutic relaxation.",
+      "category": "kids",
+      "category_name": "Art & Mindfulness",
+      "target_audience": "Teens and adults seeking stress relief",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for adult coloring and drawing books",
+        "Search spikes for mindfulness activities"
+      ],
+      "flipkart_signals": [
+        "Strong interest in hobby and art books",
+        "High repeat purchase rate for activity books"
+      ],
+      "recommended_keywords": [
+        "mandala drawing guide",
+        "mindfulness art therapy",
+        "how to draw mandalas",
+        "stress relief drawing",
+        "zen doodle patterns"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-24"
+    },
+    {
+      "id": "ai-assisted-creative-writing-workflows-2026-12-24",
+      "title": "AI-Assisted Creative Writing Workflows",
+      "subtitle": "How to Use LLMs to Overcome Writer's Block and Build Worlds",
+      "topic": "A technical guide for writers on how to use AI tools for brainstorming, character development, and outlining without sacrificing creative voice.",
+      "category": "tech",
+      "category_name": "Writing & Technology",
+      "target_audience": "Aspiring authors and content creators",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in AI-related productivity books",
+        "High interest in creative writing aids"
+      ],
+      "flipkart_signals": [
+        "Growing demand for digital skill-building books",
+        "Interest in professional development tools"
+      ],
+      "recommended_keywords": [
+        "ai for writers",
+        "creative writing with ai",
+        "overcome writers block",
+        "ai storytelling tools",
+        "writing productivity guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-24"
+    },
     {
       "id": "space-drawing-book-rockets-rovers-2026-12-23",
       "title": "How to Draw Space Vehicles & Planets: Easy Step-by-Step Outer Space Activity Book for Kids",
