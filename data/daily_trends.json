@@ -1,8 +1,206 @@
 {
-  "last_updated": "2026-12-24 15:23:47 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-24 15:23)",
-  "total_trends": 121,
+  "last_updated": "2026-12-27 08:46:37 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-27 08:46)",
+  "total_trends": 127,
   "trends": [
+    {
+      "id": "ai-prompt-engineering-for-indian-freelancers-2026-12-27",
+      "title": "The AI Freelancer's Edge",
+      "subtitle": "Mastering Prompt Engineering to Double Your Output and Client Rates",
+      "topic": "Practical guide on using LLMs for copywriting, coding, and design specifically for the Indian gig economy market.",
+      "category": "tech",
+      "category_name": "Technology & Business",
+      "target_audience": "Indian freelancers, digital nomads, and remote workers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for AI productivity",
+        "Rising interest in side-hustle automation"
+      ],
+      "flipkart_signals": [
+        "Growth in professional development book sales",
+        "High demand for tech-skill guides"
+      ],
+      "recommended_keywords": [
+        "AI for freelancers",
+        "prompt engineering guide",
+        "remote work productivity",
+        "digital nomad income",
+        "Indian gig economy"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-27"
+    },
+    {
+      "id": "mythical-creatures-mandala-coloring-book-2026-12-27",
+      "title": "Enchanted Mandalas: Mythical Creatures Edition",
+      "subtitle": "A Relaxing Coloring Journey Through Dragons, Phoenixes, and Griffins",
+      "topic": "Intricate mandala-style line art featuring mythical creatures for stress relief and mindfulness.",
+      "category": "kids",
+      "category_name": "Arts & Crafts",
+      "target_audience": "Kids aged 8-14 and adults seeking relaxation",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Surge in adult coloring book popularity",
+        "High engagement with fantasy-themed activity books"
+      ],
+      "flipkart_signals": [
+        "Strong demand for creative hobby books",
+        "High repeat purchase rate for activity kits"
+      ],
+      "recommended_keywords": [
+        "mandala coloring book",
+        "mythical creatures art",
+        "stress relief coloring",
+        "fantasy drawing for kids",
+        "mindfulness activities"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-27"
+    },
+    {
+      "id": "the-indian-parents-guide-to-digital-detox-2026-12-27",
+      "title": "The Analog Home",
+      "subtitle": "A 30-Day Plan to Reclaim Your Family's Focus and Connection",
+      "topic": "Strategies for parents to reduce screen time for children and reclaim quality family time through offline activities.",
+      "category": "health",
+      "category_name": "Parenting & Wellness",
+      "target_audience": "Urban Indian parents struggling with child screen addiction",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising parent concern over screen time",
+        "High demand for parenting self-help"
+      ],
+      "flipkart_signals": [
+        "Trending search for family wellness books",
+        "Growth in parenting category"
+      ],
+      "recommended_keywords": [
+        "digital detox for kids",
+        "parenting guide",
+        "screen time management",
+        "family connection activities",
+        "child wellness"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-27"
+    },
+    {
+      "id": "micro-investing-for-indian-gen-z-2026-12-27",
+      "title": "The Pocket Investor",
+      "subtitle": "How to Build Wealth with Small Daily Contributions",
+      "topic": "A beginner-friendly guide to micro-investing, fractional shares, and automated savings in the Indian market.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Gen Z and young professionals in India",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High interest in stock market for beginners",
+        "Search volume for micro-investing apps"
+      ],
+      "flipkart_signals": [
+        "Top-selling finance books for youth",
+        "High demand for wealth building strategies"
+      ],
+      "recommended_keywords": [
+        "micro investing India",
+        "Gen Z finance",
+        "wealth building guide",
+        "stock market for beginners",
+        "automated savings"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-27"
+    },
+    {
+      "id": "sleep-science-for-high-performers-2026-12-27",
+      "title": "The Performance Sleeper",
+      "subtitle": "Optimize Your Circadian Rhythm for Peak Mental Clarity",
+      "topic": "Science-backed protocols for improving sleep quality to enhance cognitive function and professional performance.",
+      "category": "health",
+      "category_name": "Health & Biohacking",
+      "target_audience": "Corporate professionals, entrepreneurs, and high-achievers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High demand for biohacking and wellness",
+        "Rising interest in sleep optimization"
+      ],
+      "flipkart_signals": [
+        "Growth in health and wellness category",
+        "Strong demand for productivity literature"
+      ],
+      "recommended_keywords": [
+        "sleep science",
+        "circadian rhythm optimization",
+        "biohacking for performance",
+        "mental clarity guide",
+        "deep sleep protocols"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-27"
+    },
+    {
+      "id": "the-art-of-persuasive-speaking-for-introverts-2026-12-27",
+      "title": "Quiet Influence",
+      "subtitle": "Mastering Public Speaking and Negotiation Without Changing Your Personality",
+      "topic": "Communication strategies tailored for introverts to excel in corporate boardrooms and networking events.",
+      "category": "mindset",
+      "category_name": "Communication & Career",
+      "target_audience": "Introverted professionals and students",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for communication skills",
+        "Strong interest in introvert-focused self-help"
+      ],
+      "flipkart_signals": [
+        "Trending career development books",
+        "High demand for soft skills training"
+      ],
+      "recommended_keywords": [
+        "public speaking for introverts",
+        "persuasive communication",
+        "negotiation skills",
+        "career growth for introverts",
+        "soft skills guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-27"
+    },
     {
       "id": "solar-system-exploration-for-little-explorers-2026-12-24",
       "title": "Solar System Exploration for Little Explorers",
