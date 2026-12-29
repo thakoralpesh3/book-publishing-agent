@@ -1,8 +1,200 @@
 {
-  "last_updated": "2026-12-27 08:46:37 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-27 08:46)",
-  "total_trends": 127,
+  "last_updated": "2026-12-29 15:11:47 UTC",
+  "last_scouted": "Gemini Live Scout (2026-12-29 15:11)",
+  "total_trends": 133,
   "trends": [
+    {
+      "id": "mitochondrial-optimization-biohacking-india-2026-12-29",
+      "title": "The Mitochondrial Reset",
+      "subtitle": "Fueling Energy and Longevity for the Modern Indian Professional",
+      "topic": "A guide on biohacking, circadian rhythm alignment, and nutrition specifically tailored to the Indian climate and dietary habits to combat chronic fatigue.",
+      "category": "health",
+      "category_name": "Wellness & Biohacking",
+      "target_audience": "Urban professionals aged 25-45 suffering from burnout",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Rising search for 'biohacking' in India",
+        "High demand for energy-boosting wellness books"
+      ],
+      "flipkart_signals": [
+        "Growth in health supplement and wellness book bundles"
+      ],
+      "recommended_keywords": [
+        "biohacking india",
+        "energy optimization",
+        "mitochondrial health",
+        "burnout recovery",
+        "wellness habits"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-29"
+    },
+    {
+      "id": "mythical-creatures-drawing-adventure-2026-12-29",
+      "title": "Draw Your Own Mythical Beasts",
+      "subtitle": "A Step-by-Step Guide to Dragons, Griffins, and Indian Folklore Monsters",
+      "topic": "An interactive drawing book focusing on mythical creatures, blending global fantasy with Indian mythological figures to engage children creatively.",
+      "category": "kids",
+      "category_name": "Children's Activity Books",
+      "target_audience": "Kids aged 7-12 interested in fantasy and art",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High conversion on 'how to draw' children's books",
+        "Increased interest in fantasy-themed activity books"
+      ],
+      "flipkart_signals": [
+        "Strong sales for art and craft activity kits"
+      ],
+      "recommended_keywords": [
+        "how to draw dragons",
+        "mythical creatures drawing",
+        "kids art book",
+        "fantasy drawing for kids",
+        "creative activity book"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-29"
+    },
+    {
+      "id": "ai-prompt-engineering-for-marketing-2026-12-29",
+      "title": "The AI Marketing Architect",
+      "subtitle": "Mastering Prompt Engineering for High-Converting Ad Copy and Content",
+      "topic": "Practical workflows for using LLMs to generate marketing copy, social media calendars, and email funnels for Indian small business owners.",
+      "category": "tech",
+      "category_name": "AI & Business Productivity",
+      "target_audience": "Digital marketers, solopreneurs, and small business owners",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Top-tier search volume for 'AI for business'",
+        "High demand for practical AI implementation guides"
+      ],
+      "flipkart_signals": [
+        "Spike in professional development and digital marketing books"
+      ],
+      "recommended_keywords": [
+        "AI prompt engineering",
+        "digital marketing automation",
+        "AI for business growth",
+        "content creation AI",
+        "marketing copy guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-29"
+    },
+    {
+      "id": "the-bharat-dividend-investor-2026-12-29",
+      "title": "The Bharat Dividend Investor",
+      "subtitle": "Building a Passive Income Stream with Indian Blue-Chip Stocks",
+      "topic": "A strategic guide to building a dividend-focused portfolio specifically within the Indian stock market context, focusing on long-term wealth preservation.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "Middle-class investors looking for stable passive income",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High interest in 'dividend investing' and 'stock market for beginners'",
+        "Consistent bestseller status for Indian finance authors"
+      ],
+      "flipkart_signals": [
+        "High demand for investment and wealth management books"
+      ],
+      "recommended_keywords": [
+        "dividend investing india",
+        "passive income stocks",
+        "wealth creation india",
+        "stock market strategy",
+        "financial independence"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-29"
+    },
+    {
+      "id": "deep-work-for-students-india-2026-12-29",
+      "title": "The Focused Student",
+      "subtitle": "Mastering Deep Work and Concentration in the Age of Distraction",
+      "topic": "Techniques for Indian students to improve focus, study efficiency, and memory retention using deep work principles adapted for competitive exam environments.",
+      "category": "mindset",
+      "category_name": "Productivity & Focus",
+      "target_audience": "Students preparing for JEE, NEET, UPSC, and board exams",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search volume for 'study tips' and 'concentration techniques'",
+        "High demand for academic productivity guides"
+      ],
+      "flipkart_signals": [
+        "Strong performance of exam preparation and self-help books"
+      ],
+      "recommended_keywords": [
+        "deep work for students",
+        "study focus tips",
+        "concentration techniques",
+        "exam success guide",
+        "memory retention"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-29"
+    },
+    {
+      "id": "zero-waste-kitchen-india-2026-12-29",
+      "title": "The Zero-Waste Indian Kitchen",
+      "subtitle": "Sustainable Cooking, Composting, and Conscious Consumption",
+      "topic": "A practical guide to reducing food waste, sustainable storage, and composting in the context of typical Indian household kitchens.",
+      "category": "health",
+      "category_name": "Sustainable Living",
+      "target_audience": "Environmentally conscious homemakers and young families",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "Growing trend for 'sustainable living' and 'zero waste' in India",
+        "High engagement with eco-friendly lifestyle content"
+      ],
+      "flipkart_signals": [
+        "Rising interest in home management and sustainable products"
+      ],
+      "recommended_keywords": [
+        "zero waste kitchen",
+        "sustainable living india",
+        "eco-friendly cooking",
+        "food waste reduction",
+        "conscious consumption"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2026-12-29"
+    },
     {
       "id": "ai-prompt-engineering-for-indian-freelancers-2026-12-27",
       "title": "The AI Freelancer's Edge",
