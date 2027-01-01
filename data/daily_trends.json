@@ -1,8 +1,207 @@
 {
-  "last_updated": "2026-12-29 15:11:47 UTC",
-  "last_scouted": "Gemini Live Scout (2026-12-29 15:11)",
-  "total_trends": 133,
+  "last_updated": "2027-01-01 15:20:51 UTC",
+  "last_scouted": "Gemini Live Scout (2027-01-01 15:20)",
+  "total_trends": 139,
   "trends": [
+    {
+      "id": "how-to-draw-dinosaurs-and-prehistoric-beasts-2027",
+      "title": "How to Draw Dinosaurs and Prehistoric Beasts",
+      "subtitle": "Step-by-Step Drawing Guide with Fun Facts for Kids Ages 6-12",
+      "topic": "Step-by-step drawing instructions for T-Rex, Triceratops, Velociraptor, Mammoth, and Pterodactyl with grid guides and dinosaur fun facts.",
+      "category": "kids",
+      "category_name": "Children's Books",
+      "target_audience": "Kids ages 6-12, parents, art teachers, gift shoppers",
+      "book_type": "activity_drawing",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 5,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Amazon Movers & Shakers",
+      "amazon_signals": [
+        "Top 10 search query on KDP Kids Activity",
+        "High purchase conversion rate on dino gift books",
+        "Strong demand for non-screen weekend activities"
+      ],
+      "flipkart_signals": [
+        "Trending in Flipkart Kids Activity & Craft section",
+        "High volume of bundle purchases with sketch sets"
+      ],
+      "recommended_keywords": [
+        "how to draw dinosaurs for kids",
+        "dinosaur drawing book",
+        "step by step dino art activity",
+        "prehistoric creatures drawing guide",
+        "kids activity book ages 6-12"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2027-01-01"
+    },
+    {
+      "id": "local-llm-mastery-privacy-first-ai-2027",
+      "title": "Local LLM Mastery",
+      "subtitle": "Deploying Private, Open-Source AI Models on Personal Hardware",
+      "topic": "Practical setup, optimization, and real-world workflows for running open-source large language models locally without cloud APIs or data leaks.",
+      "category": "tech",
+      "category_name": "Technology & AI",
+      "target_audience": "Software engineers, data privacy conscious developers, tech tinkerers",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "Tech Bestseller Trend",
+      "amazon_signals": [
+        "Spike in queries for local AI hardware optimization",
+        "Rising sales in privacy engineering literature"
+      ],
+      "flipkart_signals": [
+        "Growing search volume for practical AI dev books in Tier 1 cities",
+        "High wishlisting in computer science categories"
+      ],
+      "recommended_keywords": [
+        "run local llm guide",
+        "private ai hardware setup",
+        "open source llm deployment",
+        "ollama and vllm optimization",
+        "data privacy ai engineering"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2027-01-01"
+    },
+    {
+      "id": "the-night-shift-circadian-reset-2027",
+      "title": "The Night Shift Circadian Reset",
+      "subtitle": "Optimizing Sleep, Energy, and Metabolism for IT & Rotating Shift Workers",
+      "topic": "Science-backed protocols for managing circadian rhythms, light therapy, meal timing, and sleep hygiene specifically for night-shift and IT professionals.",
+      "category": "health",
+      "category_name": "Health & Wellness",
+      "target_audience": "BPO employees, IT night-shift engineers, healthcare workers, rotating shift staff",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 7,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Rising Star",
+      "amazon_signals": [
+        "Increased search volume for night shift fatigue recovery",
+        "Positive review momentum in occupational health subgenres"
+      ],
+      "flipkart_signals": [
+        "Strong demand in tech hub cities (Bengaluru, Hyderabad, NCR)",
+        "High purchase rate among corporate wellness buyers"
+      ],
+      "recommended_keywords": [
+        "night shift health guide",
+        "circadian rhythm sleep protocol",
+        "it worker fatigue recovery",
+        "shift work diet and sleep",
+        "occupational sleep hygiene"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2027-01-01"
+    },
+    {
+      "id": "the-gcc-nri-wealth-blueprint-2027",
+      "title": "The GCC NRI Wealth Blueprint",
+      "subtitle": "Cross-Border Tax Planning, Real Estate, and High-Yield Investing for Gulf Expats",
+      "topic": "Comprehensive guide for Non-Resident Indians in UAE, Qatar, Saudi Arabia, and Kuwait covering FEMA rules, taxation, cross-border remittances, and Indian asset allocation.",
+      "category": "wealth",
+      "category_name": "Personal Finance",
+      "target_audience": "NRIs in GCC countries, financial advisors, cross-border investors",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 9,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "Very High",
+      "badge": "Flipkart Hot Seller",
+      "amazon_signals": [
+        "High Kindle ebook sales in UAE and Saudi Arabia stores",
+        "Frequent customer searches for NRI tax laws 2027"
+      ],
+      "flipkart_signals": [
+        "Top pre-order demand for cross-border financial guides",
+        "Heavy search traffic driven by NRI hubs"
+      ],
+      "recommended_keywords": [
+        "gcc nri tax guide",
+        "nri real estate investment india",
+        "fema rules for uae expat",
+        "dubai to india money management",
+        "nri wealth management blueprint"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2027-01-01"
+    },
+    {
+      "id": "monk-mode-protocol-hyper-focus-2027",
+      "title": "The Monk Mode Protocol",
+      "subtitle": "Deep Focus Routines and Isolation Cycles for Remote Professionals",
+      "topic": "A 30-day practical system to eliminate digital distraction, execute deep work blocks, and achieve high output for programmers, writers, and remote knowledge workers.",
+      "category": "mindset",
+      "category_name": "Personal Productivity",
+      "target_audience": "Remote workers, freelancers, software developers, founders",
+      "book_type": "standard",
+      "suggested_trim_size": "6x9",
+      "suggested_chapters": 6,
+      "demand_score": 99,
+      "competition_score": "Medium",
+      "profit_potential": "High",
+      "badge": "Amazon Bestseller Trend",
+      "amazon_signals": [
+        "High search intent for monk mode and deep focus protocols",
+        "Strong cross-selling with daily productivity journals"
+      ],
+      "flipkart_signals": [
+        "Popular choice in self-help and professional development top lists",
+        "High customer ratings in motivation sub-categories"
+      ],
+      "recommended_keywords": [
+        "monk mode deep work guide",
+        "digital detox productivity system",
+        "hyper focus protocol remote work",
+        "eliminate distraction habit guide",
+        "peak performance daily routine"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2027-01-01"
+    },
+    {
+      "id": "python-programming-for-creative-kids-2027",
+      "title": "Python Programming for Creative Kids",
+      "subtitle": "Build 10 Mini-Games Step by Step (Ages 9-14)",
+      "topic": "Beginner-friendly Python coding guide introducing graphics, logic, loops, and game design concepts through fun hands-on projects for middle schoolers.",
+      "category": "kids",
+      "category_name": "STEM & Education",
+      "target_audience": "Kids ages 9-14, parents, coding bootcamp instructors",
+      "book_type": "standard",
+      "suggested_trim_size": "8.5x11",
+      "suggested_chapters": 8,
+      "demand_score": 99,
+      "competition_score": "Low",
+      "profit_potential": "High",
+      "badge": "STEM Educational Trend",
+      "amazon_signals": [
+        "Consistent growth in kids programming category sales",
+        "High gift purchase rate during holiday seasons"
+      ],
+      "flipkart_signals": [
+        "High search velocity for kids coding books in India",
+        "Popular selection for school prize distributions"
+      ],
+      "recommended_keywords": [
+        "python coding for kids",
+        "learn python building games",
+        "stem computer programming kids",
+        "coding book middle school",
+        "beginner python project guide"
+      ],
+      "is_hot_daily_trend": true,
+      "scouted_date": "2027-01-01"
+    },
     {
       "id": "mitochondrial-optimization-biohacking-india-2026-12-29",
       "title": "The Mitochondrial Reset",
